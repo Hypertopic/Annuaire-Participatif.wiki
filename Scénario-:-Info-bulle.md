@@ -7,6 +7,7 @@ Actuellement, les info-bulles sont inutilisables car beaucoup de mots-clés ne s
 3. Il clique sur le bouton d'édition.
 4. Il remplit le formulaire.
 5. Il valide le formulaire.
+
 ## Edition des informations via l'info-bulle
 1. L'utilisateur recherche sa fiche via le trombinoscope.
 2. Il étend son info-bulle via un bouton "voir plus d'informations"

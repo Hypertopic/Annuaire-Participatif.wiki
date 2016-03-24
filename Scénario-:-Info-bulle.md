@@ -11,3 +11,8 @@ Le bût serait de supprimer les info-bulles et de les remplacer par une fiche d'
 2. Il va dans son profil.
 3. Il remplit les champs du formulaire.
 4. Il valide le formulaire.
+
+## Recherche des informations d'un utilisateur
+1. Lancer une recherche sur l'utilisateur recherché.
+2. Le localiser
+3. Étendre sa fiche d'information via un bouton "voir plus d'informations".

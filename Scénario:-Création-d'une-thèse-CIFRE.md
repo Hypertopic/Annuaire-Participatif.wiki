@@ -1,3 +1,4 @@
+# Infos récupérées sur le site UTT : 
 Le dispositif CIFRE (Conventions Industrielles de Formation par la REcherche) subventionne toute entreprise de droit français qui embauche un doctorant pour le placer au cœur d’une collaboration de recherche avec un laboratoire public. Les travaux aboutiront à la soutenance d’une thèse en trois ans. Les CIFRE sont intégralement financées par le Ministère de l’Enseignement Supérieur et de la Recherche qui en a confié la mise en œuvre à l’Association Nationale de la Recherche et de la Technologie – ANRT – (cf. son site www.anrt.asso.fr/index.jsp ).
  Il s’agit d’une collaboration tripartite impliquant une entreprise, une équipe universitaire, en l’occurrence de l’UTT, un doctorant. Ce dernier est préalablement sélectionné par l’entreprise et/ou le(s) directeur(s) de thèse. En parallèle,
 - L’étudiant dépose son dossier de candidature auprès de l’Ecole doctorale qui étudie son admission éventuelle.
@@ -10,3 +11,19 @@ Le dispositif CIFRE (Conventions Industrielles de Formation par la REcherche) su
  - qu’avec l’accord de la DVPI (cf. contrat d’accompagnement).
 
 Quand le financement CIFRE est confirmé, le doctorant est salarié de l’entreprise qui recevra, elle, une subvention de l’ANRT.
+
+# Scénario
+
+## Nom : 
+## Description : 
+## Acteurs : 
+1. a
+1. b
+1. c
+## Préalable : 
+## Conséquents : 
+## Séquence d'événements : 
+1. a
+1. b
+1. c
+## Exceptions : 

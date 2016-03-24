@@ -3,7 +3,7 @@ Actuellement, les info-bulles sont inutilisables car beaucoup de mots-clés ne s
 
 # Scénario proposé
 ## Notre idée
-Le bût serait de supprimer les info-bulles et de les remplacer par une liste déroulante d'informations afin d'améliorer la lisibilité de l'affichage des personnes et de leurs informations.
+Le bût serait de supprimer les info-bulles et de les remplacer par une fiche d'informations qui serait affichable ou non par un simple clic afin d'améliorer la lisibilité de l'affichage des personnes et de leurs informations.
 
 ## Ajout/Edition des informations via le profil
 1. L'utilisateur se connecte.

@@ -2,9 +2,11 @@ Le dispositif CIFRE (Conventions Industrielles de Formation par la REcherche) su
  Il s’agit d’une collaboration tripartite impliquant une entreprise, une équipe universitaire, en l’occurrence de l’UTT, un doctorant. Ce dernier est préalablement sélectionné par l’entreprise et/ou le(s) directeur(s) de thèse. En parallèle,
 - L’étudiant dépose son dossier de candidature auprès de l’Ecole doctorale qui étudie son admission éventuelle.
 - L’entreprise et l’enseignant-chercheur se mettent en rapport avec la Direction de la Valorisation et des Partenariats Industriels (DVPI) de l’UTT pour mettre en place le contrat de collaboration qui devra être signé entre les deux entités. La DVPI informe l’Ecole Doctorale de son accord pour la mise en place de la thèse CIFRE. L’Ecole Doctorale fournit alors l’attestation d’admission du candidat (si celle-ci est avérée) demandée par l’ANRT et nécessaire au dépôt du dossier.
+
 - L’entreprise dépose ce dossier auprès de l’ANRT qui communique sa décision sous deux à trois mois.
 - A réception de l’accord de l’ANRT, l’étudiant sera alors en mesure de procéder à son inscription.
  L’Ecole Doctorale ne peut procéder à l’inscription de l’étudiant :
--          que sur présentation de l’accord de l’ANRT concernant la convention CIFRE ou sur présentation de l’engagement de l’entreprise à prendre en charge la rémunération du doctorant dans son intégralité,
--          qu’avec l’accord de la DVPI (cf. contrat d’accompagnement).
- Quand le financement CIFRE est confirmé, le doctorant est salarié de l’entreprise qui recevra, elle, une subvention de l’ANRT.
+ - que sur présentation de l’accord de l’ANRT concernant la convention CIFRE ou sur présentation de l’engagement de l’entreprise à prendre en charge la rémunération du doctorant dans son intégralité,
+ - qu’avec l’accord de la DVPI (cf. contrat d’accompagnement).
+
+Quand le financement CIFRE est confirmé, le doctorant est salarié de l’entreprise qui recevra, elle, une subvention de l’ANRT.

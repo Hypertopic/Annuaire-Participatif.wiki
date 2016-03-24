@@ -14,16 +14,4 @@ Quand le financement CIFRE est confirmé, le doctorant est salarié de l’entre
 
 # Scénario
 
-## Nom : 
-## Description : 
-## Acteurs : 
-1. a
-1. b
-1. c
-## Préalable : 
-## Conséquents : 
-## Séquence d'événements : 
-1. a
-1. b
-1. c
-## Exceptions : 
+jean paul

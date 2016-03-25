@@ -18,3 +18,11 @@ Une entreprise AAA, spécialisée dans X et Y, souhaite un crédit "Recherches e
 Elle en parle à "une connaissance" (enseignant-chercheur) et ce dernier indique sur "l'outil" que l'entreprise AAA cherche un étudiant intéressé par X et/ou Y. (NB: l'entreprise n'accède pas à l'outil, tout se fait via l'enseignant-chercheur).
 L'outil filtre les étudiants ayant indiqués qu'ils étaient intéressés par X et/ou Y, mais aussi donne la liste des enseignant-chercheurs qui ont les compétences dans X et/ou Y.
 L'enseignant-chercheur choisit/met en relation les personnes adéquates.
+
+
+#Scénario détaillé
+La SNCF souhaite réaliser une thèse CIFRE dans le domaine informatique mais sur l’informatique appliqué au domaine de la mécanique. Ayant déjà travaillé avec l’UTT sur un sujet de thèse en informatique avec Aurélien Bénel, elle décide de recontacter ce dernier pour savoir s’il était intéressé par la direction de cette thèse.
+
+Aurélien Bénel étant spécialisé dans le domaine de l’informatique et non pas en en mécanique il décide de rechercher des enseignants de la filière "Technologie de l'information pour la mécanique" (TIM) qui seraient plus apte à diriger cette thèse CIFRE. ** Décrire un peu plus précisément les modalités de la recherche sur l'annuaire **
+
+Pour cela Aurélien Bénel décide d’utiliser l’annuaire participatif et décide de rechercher les enseignants de la filière TIM. Aurélien Bénel trouve plusieurs enseignants dans cette filière et décide de contacter Mme Dupont, enseignante-chercheuse dans la filière TIM, qui a indiquée être intéressée par la direction d’une thèse CIFRE.

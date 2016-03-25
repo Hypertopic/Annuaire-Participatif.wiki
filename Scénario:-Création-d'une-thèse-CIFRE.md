@@ -14,7 +14,7 @@ Quand le financement CIFRE est confirmé, le doctorant est salarié de l’entre
 
 # Scénario
 
-Une entreprise AAA, spécialisé dans X et Y, souhaite un crédit "Recherches et développement", ce qui signifie qu'il lui faut un étudiant (doctorant) pour prouver qu'elle fait vraiment de la recherche.
+Une entreprise AAA, spécialisée dans X et Y, souhaite un crédit "Recherches et développement", ce qui signifie qu'il lui faut un étudiant (doctorant) pour prouver qu'elle fait vraiment de la recherche.
 Elle en parle à "une connaissance" (enseignant-chercheur) et ce dernier indique sur "l'outil" que l'entreprise AAA cherche un étudiant intéressé par X et/ou Y. (NB: l'entreprise n'accède pas à l'outil, tout se fait via l'enseignant-chercheur).
-L'outil filtre les étudiants ayant indiqué qu'ils étaient intéressés par X et/ou Y, mais aussi donne la liste des enseignant-chercheurs qui ont les compétences dans X et/ou Y.
+L'outil filtre les étudiants ayant indiqués qu'ils étaient intéressés par X et/ou Y, mais aussi donne la liste des enseignant-chercheurs qui ont les compétences dans X et/ou Y.
 L'enseignant-chercheur choisit/met en relation les personnes adéquates.

@@ -6,3 +6,4 @@ Sur le trombinoscope:
 - possibilité d'inviter des membres de l'annuaire (et donc de les rechercher, pendant la création)
 - possibilité de consulter la liste de tous les projets en cours
 - possibilité de créer un fil de discussion (chat) pour le groupe de projet
+- possibilité de commenter un projet ou une tâche relative au projet

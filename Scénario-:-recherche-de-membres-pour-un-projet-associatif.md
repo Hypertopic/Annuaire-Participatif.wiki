@@ -1,6 +1,6 @@
-### **Scénario**
+# **Acteurs** : étudiants et professeurs au sein de l'_UTT_
 
-**Acteurs** : étudiants et professeurs au sein de l'_UTT_
+# **Scénario**
 
 1 - Dans le cadre de l'association _Robotik_, Bob, étudiant en _ISI_, ne dispose pas de toutes les compétences nécessaires pour mener à terme le projet qu'il souhaite réaliser. Il cherche ainsi au sein de l'_UTT_ un enseignant-chercheur expert en mécanique et deux étudiants compétents dans le domaine des matériaux.
 

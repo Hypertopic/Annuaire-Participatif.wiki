@@ -4,4 +4,5 @@
 
 #Liste des fonctionnalités:
 1. Ajout d'une fiche d'informations
+2. Gestion de projet via l'annuaire
 2. Liste de compétences

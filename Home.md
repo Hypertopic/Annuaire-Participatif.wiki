@@ -3,5 +3,5 @@
 2. Recherche de membres pour un projet associatif
 
 #Liste des fonctionnalités:
-1. Fiche d'informations
+1. Ajout d'une fiche d'informations
 2. Liste de compétences

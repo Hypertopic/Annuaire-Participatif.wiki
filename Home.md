@@ -7,12 +7,12 @@
 TODO
 ##2. Recherche de membres pour un projet associatif
 - Fiche d'informations: consulter fiche administration d'un étudiant/enseignant
-- Associer une compétence à qqun
+- Associer une compétence à quelqu'un
 - Ajouter, modifier, supprimer, réorganiser une compétence
-- Rechercher une personne par compétence (ex: mécanique, electronique, etc.)
+- Rechercher une personne par compétence (ex : mécanique, electronique, etc.)
 - Ajouter, modifier, supprimer, réorganiser un centre d'intérêt
 - Rechercher une personne par centre d'intérêts
-- email/telephone disponible facilement pour contacter
+- Email / téléphone disponible facilement pour contacter
 
 #Boite à idées
 0. Rendre l'annuaire participatif disponible aux étudiants

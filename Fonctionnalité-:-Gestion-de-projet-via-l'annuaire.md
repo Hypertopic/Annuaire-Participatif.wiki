@@ -1,0 +1,7 @@
+Sur le trombinoscope:
+- possibilité de créer un projet, avec titre, description et compétence requise pour le rejoindre, possibilité de limité seulement aux étudiants ou professeurs
+- pour un etudiant/professeur, possibilité de rejoindre un projet (demander de le rejoindre)
+- pour le créateur du projet, possibilité d'accepter, refuser une demande
+- possibilité de rechercher des projets (par titre, par créateur, pas contributeur ou par compétences nécessaires)
+- possibilité d'invité des membres de l'annuaire (et donc de les rechercher, pendant la création)
+- possibilité de consulter la liste de tous les projets en cours

@@ -5,3 +5,4 @@ Sur le trombinoscope:
 - possibilité de rechercher des projets (par titre, par créateur, pas contributeur ou par compétences nécessaires)
 - possibilité d'invité des membres de l'annuaire (et donc de les rechercher, pendant la création)
 - possibilité de consulter la liste de tous les projets en cours
+- possibilité de créer un fil de discussion (chat) pour le groupe de projet

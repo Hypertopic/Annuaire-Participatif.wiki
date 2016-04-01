@@ -17,8 +17,11 @@ La SNCF souhaite réaliser une thèse CIFRE dans le domaine informatique mais su
 
 Aurélien Bénel étant spécialisé dans le domaine de l’informatique et non pas en en mécanique il décide de rechercher des enseignants de la filière "Technologie de l'information pour la mécanique" (TIM) qui seraient plus apte à diriger cette thèse CIFRE. ** Décrire un peu plus précisément les modalités de la recherche sur l'annuaire **
 
-Pour cela Aurélien Bénel décide d’utiliser l’annuaire participatif et décide de rechercher les enseignants de la filière TIM. Aurélien Bénel trouve plusieurs enseignants dans cette filière et décide de contacter Mme Dupont, enseignante-chercheuse dans la filière TIM, qui a indiquée être intéressée par la direction d’une thèse CIFRE.
+Pour cela Aurélien Bénel décide d’utiliser l’annuaire participatif et décide de rechercher les enseignants de la filière TIM. 
 
+1- Aurélien Bénel trouve plusieurs enseignants dans cette filière et décide de contacter Mme Dupont, enseignante-chercheuse dans la filière TIM, qui a indiquée être intéressée par la direction d’une thèse CIFRE.
+
+2- Aurélien Bénel ne trouve pas la compétence recherché et s'abonne à l'alerte liée à cette compétence. Un email est envoyé 3 mois plus tard car Bob vient d'ajouter cette compétence. Aurélien Bénel contact Bob.
 
 #Fontionalités associées au scénario
 * Fiche d'informations: consulter fiche administration d'un étudiant/enseignant

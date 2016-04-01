@@ -4,7 +4,13 @@
 
 #Liste des fonctionnalités par scénario:
 ##1. Création d'une thèse CIFRE
-
+- Fiche d'informations: consulter fiche administration d'un étudiant/enseignant
+- Associer une compétence à quelqu'un
+- Ajouter, modifier, supprimer, réorganiser une compétence
+- Rechercher une personne par compétence (ex : mécanique, electronique, etc.)
+- Ajouter, modifier, supprimer, réorganiser une uv
+- Rechercher un enseignant par uv (IF05, IF14...)
+- Email / téléphone disponible facilement pour contacter
 ##2. Recherche de membres pour un projet associatif
 - Fiche d'informations: consulter fiche administration d'un étudiant/enseignant
 - Associer une compétence à quelqu'un

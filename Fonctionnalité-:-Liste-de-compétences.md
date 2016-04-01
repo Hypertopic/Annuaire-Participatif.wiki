@@ -3,11 +3,17 @@
 M.Durant vient de finir une formation de 2 semaines sur AngularJS avec 2 de ses collègues Mme Cahier et M.Bic. Afin d'informer l'établissement de ses nouvelles compétences, M.Durant souhaite compléter l'annuaire participatif. Cependant M.Bic ayant attrapé la varicelle à la fin de la première semaine, il n'a pas pu assister à la seconde moitié de la formation.
 
 ## Ajout de compétences
-1. M.Durant se connecte à son compte
-2. M.Durant consulte son profil
-3. M.Durant clique sur le bouton "Ajouter une compétence"
-4. M.Durant renseigne "AngularJS" dans le champ texte prévu à cet effet
-5. M.Durant valide sa saisie en cliquant sur le bouton "Enregistrer"
+
+version 0 : 
+1 - Bob a acquit une nouvelle compétence, la modélisation 3D. Il l'ajoute a son profil. Il n'y a aucune vérification du système. La compétence est enregistrée telle quelle.
+
+version 1 :
+1 - Bob a acquit une nouvelle compétence, REST et souhaite le renseigner dans l'annuaire pour participer éventuellement à des projets liés à ce domaine.
+
+2 - Il saisit le mot clef webservice et le système lui propose le mot-clef 'REST'
+
+3 - Le système lui propose aussi des compétences associées : JSON, XML... car 3 autres utilisateurs ont les mots-clefs webservice et REST.
+
 
 ## Proposition de compétences
 6. M.Durant recherche le profil de Mme Cahier en renseignant son nom dans le champs de recherche associé

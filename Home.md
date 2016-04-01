@@ -15,3 +15,4 @@
 1. Fiche d'informations
 2. Gestion de projet via l'annuaire
 3. Liste de compétences
+4. Mise en place d'alerte dans la cas où personne ne correspond lors d'une recherche

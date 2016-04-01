@@ -34,5 +34,5 @@ URL du groupe Facebook:
 
 **Groupe du vendredi**
 
-- Organisation du projet
+- Organisation du projet (création de la page de suivi, ré-organisation de la homepage)
 - Création de la liste des fonctionnalités à partir du scénario "Création d'une thèse CIFRE"

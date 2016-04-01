@@ -38,3 +38,5 @@ URL du groupe Facebook:
 - Création de la liste des fonctionnalités à partir du scénario "Création d'une thèse CIFRE"
 - Ajout de scénario altérnatifs pour la saisie de compétence
 - Ajout de scénario altérnatifs pour la recherche de compétence (scénario thèse CIFRE)
+- Recherche d'une personne par des critères
+- Définir Déterminer le niveau de compétences

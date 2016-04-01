@@ -1,0 +1,37 @@
+Cette page a pour but de suivre les évolutions du projet, de justifier les choix pris par chacun des groupes.
+
+
+URL du groupe Facebook:
+
+## Séance n°1
+
+**Groupe du jeudi**
+
+- TODO
+
+**Groupe du vendredi**
+
+- TODO
+
+## Séance n°2 - Pascal Salembier
+
+**Groupe du jeudi**
+
+- TODO
+
+**Groupe du vendredi**
+
+- Ecriture du scénario "Création d'une thèse CIFRE"
+- Ecriture du scénario "Ajout de compétences"
+
+
+## Séance n°3 - Camille Vaucelle
+
+**Groupe du jeudi**
+
+- TODO
+
+**Groupe du vendredi**
+
+- Organisation du projet
+- Création de la liste des fonctionnalités à partir du scénario "Création d'une thèse CIFRE"

@@ -11,7 +11,8 @@ URL du groupe Facebook:
 
 **Groupe du vendredi**
 
-- TODO
+- Trouver des fonctionnalités
+- Ajouter des fonctionnalités dans Issues
 
 ## Séance n°2 - Pascal Salembier
 

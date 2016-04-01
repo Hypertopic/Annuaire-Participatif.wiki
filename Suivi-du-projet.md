@@ -36,3 +36,5 @@ URL du groupe Facebook:
 
 - Organisation du projet (création de la page de suivi, ré-organisation de la homepage)
 - Création de la liste des fonctionnalités à partir du scénario "Création d'une thèse CIFRE"
+- Ajout de scénario altérnatifs pour la saisie de compétence
+- Ajout de scénario altérnatifs pour la recherche de compétence (scénario thèse CIFRE)

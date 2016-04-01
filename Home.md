@@ -11,6 +11,7 @@
 - Ajouter, modifier, supprimer, réorganiser une uv
 - Rechercher un enseignant par uv (IF05, IF14...)
 - Email / téléphone disponible facilement pour contacter
+
 ##2. Recherche de membres pour un projet associatif
 - Fiche d'informations: consulter fiche administration d'un étudiant/enseignant
 - Associer une compétence à quelqu'un

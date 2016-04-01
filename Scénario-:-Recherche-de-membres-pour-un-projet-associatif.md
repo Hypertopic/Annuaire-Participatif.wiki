@@ -1,9 +1,18 @@
 **Acteurs** : étudiants et professeurs au sein de l'_UTT_
 
-**Scénario** :
+#Scénario
 
 1 - Dans le cadre de l'association _Robotik_, Bob, étudiant en _ISI_, ne dispose pas de toutes les compétences nécessaires pour mener à terme le projet qu'il souhaite réaliser. Il cherche ainsi au sein de l'_UTT_ un enseignant-chercheur expert en mécanique et deux étudiants compétents dans le domaine des matériaux.
 
 2 - Bob se rend sur l'annuaire participatif afin de rechercher les membres de sa future équipe de travail en fonction de leur domaine de compétences.
 
 3 - A partir de la liste de résultats, il contacte le professeur et les deux étudiants par mail / téléphone selon les informations disponibles sur leur profil.
+
+#Fonctionnalités associées au scénario
+* Fiche d'informations: consulter fiche administration d'un étudiant/enseignant
+* Associer une compétence à quelqu'un
+* Ajouter, modifier, supprimer, réorganiser une compétence
+* Rechercher une personne par compétence (ex : mécanique, electronique, etc.)
+* Ajouter, modifier, supprimer, réorganiser un centre d'intérêt
+* Rechercher une personne par centre d'intérêts
+* Email / téléphone disponible facilement pour contacter

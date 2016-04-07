@@ -39,6 +39,7 @@ Cette page a pour but de suivre les évolutions du projet, de justifier les choi
 **Groupe du jeudi**
 
 - Recherche de composants graphiques (barre de recherche, boutons, checkboxes, photos enseignants / étudiants du trombinoscope...) correspondant aux scénarii _Création d'une thèse CIFRE_ et _Recherche de membres pour un projet associatif_ sur Balsamiq. Ces éléments seront assemblés lors de la séance de cours du vendredi
+- Corrections mineures du scénario _Création d'une thèse CIFRE_
 
 **Groupe du vendredi**
 

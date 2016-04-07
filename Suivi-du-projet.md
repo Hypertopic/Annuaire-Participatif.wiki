@@ -42,7 +42,7 @@ URL groupe _Balsamiq_ : https://utt.mybalsamiq.com/projects/if05-annuaire-partic
 
 - Organisation du projet (création de la page de suivi, ré-organisation de la homepage)
 - Création de la liste des fonctionnalités à partir du scénario _Création d'une thèse CIFRE_
-- Ajout de scénario altérnatifs pour la saisie de compétence
-- Ajout de scénario altérnatifs pour la recherche de compétence (scénario thèse CIFRE)
+- Ajout de scénario alternatifs pour la saisie de compétence
+- Ajout de scénario alternatifs pour la recherche de compétence (scénario thèse CIFRE)
 - Recherche d'une personne par des critères
 - Définir Déterminer le niveau de compétences

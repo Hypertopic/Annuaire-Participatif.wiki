@@ -2,7 +2,7 @@ Cette page a pour but de suivre les évolutions du projet, de justifier les choi
 
 * [Groupe Facebook](https://www.facebook.com/groups/1078261008913270/)
 
-* [Balsamiq](https://utt.mybalsamiq.com/projects/if05-annuaire-participatif/grid)
+* [Mock-up Balsamiq](https://utt.mybalsamiq.com/projects/if05-annuaire-participatif/grid)
 
 * [Prototype v0 annuaire participatif](https://alambix.utt.fr/APP_ANCOL/controleur/welcomeControllerNew.php)
 

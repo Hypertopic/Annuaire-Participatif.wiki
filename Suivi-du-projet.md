@@ -40,10 +40,10 @@ Cette page a pour but de suivre les évolutions du projet, de justifier les choi
 
 - Recherche de composants graphiques (barre de recherche, boutons, checkboxes, photos enseignants / étudiants du trombinoscope...) correspondant aux scénarii _Création d'une thèse CIFRE_ et _Recherche de membres pour un projet associatif_ sur Balsamiq. Ces éléments seront assemblés lors de la séance de cours du vendredi
 
-   - https://utt.mybalsamiq.com/mockups/4382205.png?key=6c94cf23e7f3cbc0ccfb6fb9322c90178c2575f6
-   - https://utt.mybalsamiq.com/mockups/4382187.png?key=b88044cba0ed955ab03ef9fb4c38a891fb42d402
-   - https://utt.mybalsamiq.com/mockups/4382182.png?key=720ea7e6c0d54851904588986eef138144b5387c
-   - https://utt.mybalsamiq.com/mockups/4382180.png?key=13a118cb9a1943abe86fd18d53d032e354502ff5
+   - [Création d'une thèse CIFRE](https://utt.mybalsamiq.com/mockups/4382205.png?key=6c94cf23e7f3cbc0ccfb6fb9322c90178c2575f6)
+   - [Recherche de membres pour un projet associatif](https://utt.mybalsamiq.com/mockups/4382187.png?key=b88044cba0ed955ab03ef9fb4c38a891fb42d402)
+   - [Photos étudiants](https://utt.mybalsamiq.com/mockups/4382182.png?key=720ea7e6c0d54851904588986eef138144b5387c)
+   - [Photos enseignants-chercheurs](https://utt.mybalsamiq.com/mockups/4382180.png?key=13a118cb9a1943abe86fd18d53d032e354502ff5)
 
 - Corrections mineures du scénario _Création d'une thèse CIFRE_
 

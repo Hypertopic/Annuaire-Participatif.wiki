@@ -45,7 +45,7 @@ Cette page a pour but de suivre les évolutions du projet, de justifier les choi
    - [Photos étudiants](https://utt.mybalsamiq.com/mockups/4382182.png?key=720ea7e6c0d54851904588986eef138144b5387c)
    - [Photos enseignants-chercheurs](https://utt.mybalsamiq.com/mockups/4382180.png?key=13a118cb9a1943abe86fd18d53d032e354502ff5)
 
-- Corrections mineures du scénario _Création d'une thèse CIFRE_
+- Corrections mineures apportées au scénario _Création d'une thèse CIFRE_
 
 **Groupe du vendredi**
 

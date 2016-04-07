@@ -7,7 +7,7 @@ URL du groupe Facebook:
 
 **Groupe du jeudi**
 
-- TODO
+- Rédaction du scénario "Création d'une thèse CIFRE"
 
 **Groupe du vendredi**
 
@@ -18,7 +18,9 @@ URL du groupe Facebook:
 
 **Groupe du jeudi**
 
-- TODO
+- Rédaction du scénario "Recherche de membres pour un projet associatif"
+- Mise au propre / réorganisation du travail effectué dans le Wiki par les deux groupes de TP
+- Mise en évidence des liens potentiels entre scénarii et fonctionnalités, afin de distinguer les fonctionnalités à développer en priorité des fonctionnalités annexes 
 
 **Groupe du vendredi**
 

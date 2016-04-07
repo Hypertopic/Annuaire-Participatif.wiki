@@ -5,6 +5,8 @@ URL groupe _Facebook_ : [https://www.facebook.com/groups/1078261008913270/](http
 
 URL groupe _Balsamiq_ : https://utt.mybalsamiq.com/projects/if05-annuaire-participatif/grid
 
+Prototype VO annuaire participatif : [https://alambix.utt.fr/APP_ANCOL/controleur/welcomeControllerNew.php](https://alambix.utt.fr/APP_ANCOL/controleur/welcomeControllerNew.php)
+
 ## Séance n°1
 
 **Groupe du jeudi**

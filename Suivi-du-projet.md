@@ -8,6 +8,7 @@ URL du groupe Facebook:
 **Groupe du jeudi**
 
 - Rédaction du scénario "Création d'une thèse CIFRE"
+- Rédaction de la fonctionnalité "Ajout d'une fiche d'informations"
 
 **Groupe du vendredi**
 

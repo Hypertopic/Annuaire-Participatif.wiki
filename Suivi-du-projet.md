@@ -20,11 +20,12 @@ URL du groupe Facebook:
 
 - Rédaction du scénario "Recherche de membres pour un projet associatif"
 - Mise au propre / réorganisation du travail effectué dans le Wiki par les deux groupes de TP
+- Discussions puis séparation entre scénarii et fonctionnalités
 - Mise en évidence des liens potentiels entre scénarii et fonctionnalités, afin de distinguer les fonctionnalités à développer en priorité des fonctionnalités annexes 
 
 **Groupe du vendredi**
 
-- Ecriture du scénario "Création d'une thèse CIFRE"
+- Evolution du scénario "Création d'une thèse CIFRE"
 - Ecriture du scénario "Ajout de compétences"
 
 

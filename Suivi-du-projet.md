@@ -36,7 +36,7 @@ URL groupe Balsamiq : https://utt.mybalsamiq.com/projects/if05-annuaire-particip
 
 **Groupe du jeudi**
 
-- Recherche de composants graphiques correspondant aux scénarii "Création d'une thèse CIFRE" et "Recherche de membres pour un projet associatif" sur Balsamiq. Ces éléments seront assemblés lors de la séance de cours du vendredi
+- Recherche de composants graphiques (barre de recherche, boutons, checkboxes, photos enseignants / étudiants du trombinoscope...) correspondant aux scénarii "Création d'une thèse CIFRE" et "Recherche de membres pour un projet associatif" sur Balsamiq. Ces éléments seront assemblés lors de la séance de cours du vendredi
 
 **Groupe du vendredi**
 

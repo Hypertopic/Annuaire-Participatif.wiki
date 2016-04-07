@@ -23,7 +23,7 @@ Pour cela Aurélien Bénel décide d’utiliser l’annuaire participatif et dé
 
 2- Aurélien Bénel ne trouve pas la compétence recherché et s'abonne à l'alerte liée à cette compétence. Un email est envoyé 3 mois plus tard car Bob vient d'ajouter cette compétence. Aurélien Bénel contact Bob.
 
-#Fontionalités associées au scénario
+#Fontionnalités associées au scénario
 * Fiche d'informations: consulter fiche administration d'un étudiant/enseignant
 * Associer une compétence à quelqu'un
 * Ajouter, modifier, supprimer, réorganiser une compétence

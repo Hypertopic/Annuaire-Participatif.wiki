@@ -19,7 +19,7 @@ Aurélien Bénel étant spécialisé dans le domaine de l’informatique et non 
 
 Pour cela Aurélien Bénel décide d’utiliser l’annuaire participatif et décide de rechercher les enseignants de la filière TIM. 
 
-1- Aurélien Bénel trouve plusieurs enseignants dans cette filière et décide de contacter Guillaume Ducellier, enseignante-chercheuse dans la filière TIM, qui a indiquée être intéressée par la direction d’une thèse CIFRE.
+1- Aurélien Bénel trouve plusieurs enseignants dans cette filière et décide de contacter Guillaume Ducellier, enseignant-chercheur dans la filière TIM, qui a indiqué être intéressé par la direction d’une thèse CIFRE.
 
 2- Aurélien Bénel ne trouve pas la compétence recherchée et s'abonne à l'alerte liée à cette compétence. Un email est envoyé 3 mois plus tard car Bob vient d'ajouter cette compétence. Aurélien Bénel contact Bob.
 

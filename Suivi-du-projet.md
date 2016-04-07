@@ -1,7 +1,7 @@
 Cette page a pour but de suivre les évolutions du projet, de justifier les choix pris par chacun des groupes.
 
 
-URL du groupe Facebook:
+URL du groupe Facebook : [https://www.facebook.com/groups/1078261008913270/](https://www.facebook.com/groups/1078261008913270/)
 
 ## Séance n°1
 

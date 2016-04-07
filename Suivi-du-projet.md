@@ -1,11 +1,11 @@
 Cette page a pour but de suivre les évolutions du projet, de justifier les choix pris par chacun des groupes.
 
+* [Groupe Facebook](https://www.facebook.com/groups/1078261008913270/)
 
-URL groupe _Facebook_ : [https://www.facebook.com/groups/1078261008913270/](https://www.facebook.com/groups/1078261008913270/)
+* [Balsamiq](https://utt.mybalsamiq.com/projects/if05-annuaire-participatif/grid)
 
-URL groupe _Balsamiq_ : https://utt.mybalsamiq.com/projects/if05-annuaire-participatif/grid
+* [Prototype v0 annuaire participatif](https://alambix.utt.fr/APP_ANCOL/controleur/welcomeControllerNew.php)
 
-Prototype VO annuaire participatif : [https://alambix.utt.fr/APP_ANCOL/controleur/welcomeControllerNew.php](https://alambix.utt.fr/APP_ANCOL/controleur/welcomeControllerNew.php)
 
 ## Séance n°1
 

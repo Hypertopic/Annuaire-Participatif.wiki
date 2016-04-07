@@ -1,7 +1,9 @@
 Cette page a pour but de suivre les évolutions du projet, de justifier les choix pris par chacun des groupes.
 
 
-URL du groupe Facebook : [https://www.facebook.com/groups/1078261008913270/](https://www.facebook.com/groups/1078261008913270/)
+URL groupe Facebook : [https://www.facebook.com/groups/1078261008913270/](https://www.facebook.com/groups/1078261008913270/)
+
+URL groupe Balsamiq : https://utt.mybalsamiq.com/projects/if05-annuaire-participatif/grid
 
 ## Séance n°1
 

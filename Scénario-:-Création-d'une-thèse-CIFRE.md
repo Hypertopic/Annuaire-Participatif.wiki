@@ -21,7 +21,7 @@ Pour cela Aurélien Bénel décide d’utiliser l’annuaire participatif et dé
 
 1- Aurélien Bénel trouve plusieurs enseignants dans cette filière et décide de contacter Mme Dupont, enseignante-chercheuse dans la filière TIM, qui a indiquée être intéressée par la direction d’une thèse CIFRE.
 
-2- Aurélien Bénel ne trouve pas la compétence recherché et s'abonne à l'alerte liée à cette compétence. Un email est envoyé 3 mois plus tard car Bob vient d'ajouter cette compétence. Aurélien Bénel contact Bob.
+2- Aurélien Bénel ne trouve pas la compétence recherchée et s'abonne à l'alerte liée à cette compétence. Un email est envoyé 3 mois plus tard car Bob vient d'ajouter cette compétence. Aurélien Bénel contact Bob.
 
 #Fontionnalités associées au scénario
 * Fiche d'informations: consulter fiche administration d'un étudiant/enseignant

@@ -66,6 +66,8 @@ TODO
 
 **Groupe du vendredi**
 
+- Modification de la page Home
 - Ajout des labels aux fonctionnalités ajoutées dans "Issues"
 - Modifications mineures du scénario _Robotique_
+- Ajout de l'issue "Regarder les coordonnées d'un membre de l'UTT"
 

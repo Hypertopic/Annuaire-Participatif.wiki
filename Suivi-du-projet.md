@@ -55,3 +55,17 @@ Cette page a pour but de suivre les évolutions du projet, de justifier les choi
 - Ajout de scénario alternatifs pour la recherche de compétence (scénario thèse CIFRE)
 - Recherche d'une personne par des critères
 - Définir Déterminer le niveau de compétences
+
+
+
+## Séance n°4 - Aurélien Benel
+
+**Groupe du jeudi**
+
+TODO
+
+**Groupe du vendredi**
+
+- Ajout des labels aux fonctionnalités ajoutées dans "Issues"
+- Modifications mineures du scénario _Robotique_
+

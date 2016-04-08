@@ -6,7 +6,10 @@
 
 2 - Bob se rend sur l'annuaire participatif afin de rechercher les membres de sa future équipe de travail en fonction de leur domaine de compétences.
 
-3 - A partir de la liste de résultats, il contacte le professeur et les deux étudiants par mail / téléphone selon les informations disponibles sur leur profil.
+3 - A partir de la liste de résultats, il contacte Michel D. et les deux étudiants(Clément F.T, Aurélien L.) par mail / téléphone selon les informations disponibles sur leur profil.
+
+![Clement F.T.](http://local-sig.utt.fr/Pub/trombi/individu/mini/35249.jpg)
+![Aurelien L.](http://local-sig.utt.fr/Pub/trombi/individu/mini/36793.jpg)
 
 #Fonctionnalités associées au scénario
 * Fiche d'informations: consulter fiche administration d'un étudiant/enseignant

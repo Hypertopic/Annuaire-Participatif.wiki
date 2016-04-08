@@ -6,16 +6,15 @@
 
 2 - Bob se rend sur l'annuaire participatif afin de rechercher les membres de sa future équipe de travail en fonction de leur domaine de compétences.
 
-3 - A partir de la liste de résultats, il contacte Michel D. et les deux étudiants(Clément F.T, Aurélien L.) par mail / téléphone selon les informations disponibles sur leur profil.
+3 - A partir de la liste de résultats, il contacte Michel D.(Enseignant chercheur) et les deux étudiants dont 
+Clément F.T, étudiant en SRT3 ainsi que Aurélien L. étudiant en SRT1) par mail / téléphone selon les informations disponibles sur leur profil.
 
-![Clement F.T.](http://local-sig.utt.fr/Pub/trombi/individu/mini/35249.jpg)
-![Aurelien L.](http://local-sig.utt.fr/Pub/trombi/individu/mini/36793.jpg)
 
 #Fonctionnalités associées au scénario
 * Fiche d'informations: consulter fiche administration d'un étudiant/enseignant
 * Associer une compétence à quelqu'un
 * Ajouter, modifier, supprimer, réorganiser une compétence
-* Rechercher une personne par compétence (ex : mécanique, electronique, etc.)
+* Rechercher une personne par compétence (ex : mécanique, électronique, etc.)
 * Ajouter, modifier, supprimer, réorganiser un centre d'intérêt
 * Rechercher une personne par centre d'intérêts
 * Email / téléphone disponible facilement pour contacter

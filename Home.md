@@ -1,6 +1,7 @@
 ##Suivi du projet
 [Suivi du projet](https://github.com/Hypertopic/Annuaire-Participatif/wiki/Suivi-du-projet)
 
+##Rechercher dans le LDAP UTT : `ldapsearch -h ldap.utt.fr -x`
 
 ##Liste des scénarios:
 1. Création d'une thèse CIFRE ([voir](https://github.com/Hypertopic/Annuaire-Participatif/wiki/Sc%C3%A9nario-:-Cr%C3%A9ation-d'une-th%C3%A8se-CIFRE))

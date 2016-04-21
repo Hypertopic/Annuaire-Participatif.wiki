@@ -19,15 +19,15 @@ Aurélien Bénel étant spécialisé dans le domaine de l’informatique et non 
 
 Pour cela Aurélien Bénel décide d’utiliser l’annuaire participatif et décide de rechercher les enseignants de la filière TIM. 
 
-1- Aurélien Bénel trouve plusieurs enseignants dans cette filière et décide de contacter Guillaume Ducellier, enseignant-chercheur dans la filière TIM, qui a indiqué être intéressé par la direction d’une thèse CIFRE.
+Aurélien Bénel trouve plusieurs enseignants dans cette filière et décide de contacter Guillaume Ducellier, enseignant-chercheur dans la filière TIM, qui a indiqué être intéressé par la direction d’une thèse CIFRE.
 
-2- Aurélien Bénel ne trouve pas la compétence "" et s'abonne à l'alerte liée à cette compétence. Un email est envoyé 3 mois plus tard car Bob vient d'ajouter cette compétence. Aurélien Bénel contact Bob.
+#Fontionnalités déjà disponibles associées au scénario:
+* Associer quelqu'un à une compétence
+* Ajouter, modifier, supprimer une compétence
+* Rechercher des personnes par compétence (ex : mécanique, électronique, etc.)
+* Ajouter, modifier, supprimer une filière (ou par UV)
+* Rechercher des enseignants par filière (ou par UV)
 
-#Fontionnalités associées au scénario
-* Fiche d'informations: consulter fiche administration d'un étudiant/enseignant
-* Associer une compétence à quelqu'un
-* Ajouter, modifier, supprimer, réorganiser une compétence
-* Rechercher une personne par compétence (ex : mécanique, électronique, etc.)
-* Ajouter, modifier, supprimer, réorganiser une UV
-* Rechercher un enseignant par UV (IF05, IF14...)
-* Email / téléphone disponible facilement pour contacter
+#Fontionnalités à développer associées au scénario:
+* Fiche d'informations: étudiant ET enseignant
+* Affichage en mosaïque pour les profils (et ajouter photo)

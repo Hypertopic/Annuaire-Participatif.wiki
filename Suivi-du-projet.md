@@ -6,6 +6,8 @@ Cette page a pour but de suivre les évolutions du projet, de justifier les choi
 
 * [Prototype v0 annuaire participatif](https://alambix.utt.fr/APP_ANCOL/controleur/welcomeControllerNew.php)
 
+* [Agorae](http://agorae.test.hypertopic.org/)
+
 
 ## Séance n°1
 

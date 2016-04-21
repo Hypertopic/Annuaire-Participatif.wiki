@@ -65,8 +65,8 @@ Cette page a pour but de suivre les évolutions du projet, de justifier les choi
 **Groupe du jeudi**
 
 - Modification de la page Home
-- Création d'une nouvelle maquette associée au scénario "Création d'une thèse CIFRE" : affichage du profil d'un enseignant (bureau, pôle, numéro de téléphone, adresse email...)
-- Création d'une nouvelle maquette associée au scénario "Recherche de membres pour un projet associatif" : affichage du profil d'un étudiant
+- Création d'une nouvelle maquette associée au scénario "Création d'une thèse CIFRE" : affichage du profil d'un enseignant (nom, prénom, bureau, pôle, numéro de téléphone, adresse email, photo, fonctions, unité de recherche)
+- Création d'une nouvelle maquette associée au scénario "Recherche de membres pour un projet associatif" : affichage du profil d'un étudiant (nom, prénom, photo, compétences, UV suivies, numéro étudiant, numéro de téléphone, adresse email, centres d'intérêts, niveau de formation)
 
 **Groupe du vendredi**
 

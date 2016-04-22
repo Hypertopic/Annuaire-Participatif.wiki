@@ -9,6 +9,12 @@
 3 - A partir de la liste de résultats, il contacte Michel D.(Enseignant chercheur) et les deux étudiants dont 
 Clément F.T, étudiant en SRT3 ainsi que Aurélien L. étudiant en SRT1) par mail / téléphone selon les informations disponibles sur leur profil.
 
+Michel D est compétent en :+1: 
+- Traitement du signal et des images en temps réel
+- Systèmes embarqués
+- Génie Electrique et Automatique
+- Informatique et réseaux
+
 
 #Fonctionnalités associées au scénario
 * Fiche d'informations: consulter fiche administration d'un étudiant/enseignant

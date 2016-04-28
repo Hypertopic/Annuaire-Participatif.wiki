@@ -8,6 +8,8 @@ Cette page a pour but de suivre les évolutions du projet, de justifier les choi
 
 * [Agorae](http://agorae.test.hypertopic.org/)
 
+* [Diagramme de cas d'utilisation](https://cacoo.com/diagrams/xsFPfYcqw9nzuqzV)
+
 
 ## Séance n°1
 

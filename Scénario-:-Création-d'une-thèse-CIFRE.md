@@ -13,13 +13,14 @@ Le dispositif CIFRE (Conventions Industrielles de Formation par la REcherche) su
 Quand le financement CIFRE est confirmé, le doctorant est salarié de l’entreprise qui recevra, elle, une subvention de l’ANRT.
 
 #Scénario détaillé
-La SNCF souhaite réaliser une thèse CIFRE dans le domaine informatique mais sur l’informatique appliqué au domaine de la mécanique. Ayant déjà travaillé avec l’UTT sur un sujet de thèse en informatique avec Aurélien Bénel, elle décide de recontacter ce dernier pour savoir s’il était intéressé par la direction de cette thèse.
+La SNCF souhaite réaliser une thèse CIFRE dans le domaine informatique mais sur l’informatique appliqué au domaine de la mécanique. Ayant déjà travaillé avec l’UTT sur un sujet de thèse en informatique avec Aurélien BENEL, elle décide de recontacter ce dernier pour savoir s’il était intéressé par la direction de cette thèse.
 
-Aurélien Bénel étant spécialisé dans le domaine de l’informatique et non pas en en mécanique il décide de rechercher des enseignants de la filière "Technologie de l'information pour la mécanique" (TIM) qui seraient plus apte à diriger cette thèse CIFRE. ** Décrire un peu plus précisément les modalités de la recherche sur l'annuaire **
+Aurélien BENEL étant spécialisé dans le domaine de l’informatique et non pas en en mécanique il décide de rechercher des enseignants de la filière "Technologie de l'information pour la mécanique" (TIM) qui seraient plus apte à diriger cette thèse CIFRE.
 
-Pour cela Aurélien Bénel décide d’utiliser l’annuaire participatif et décide de rechercher les enseignants de la filière TIM. 
+Pour cela Aurélien BENEL décide d’utiliser l’annuaire participatif et décide de rechercher les enseignants de la filière TIM. 
 
-Aurélien Bénel trouve plusieurs enseignants dans cette filière et décide de contacter Guillaume Ducellier, enseignant-chercheur dans la filière TIM, qui a indiqué être intéressé par la direction d’une thèse CIFRE.
+Aurélien BENEL trouve plusieurs enseignants dans cette filière et décide de contacter Guillaume DUCELLIER, enseignant-chercheur dans la filière TIM.
+Ensuite, il cherche la ou les personnes responsables des thèses CIFRE au niveau administratif. Pour cela, il recherche dans la section "mission de l'utt > valorisation", les personnes indiqués sous le thème "CIFRE". Il choisit donc de contacter Dora DIOP, responsable administratif des thèses CIFRE à l'UTT.
 
 #Fontionnalités déjà disponibles associées au scénario:
 * Associer quelqu'un à une compétence

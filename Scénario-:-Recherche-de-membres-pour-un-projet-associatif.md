@@ -17,7 +17,7 @@ Michel D est compétent en :
 
 
 #Fonctionnalités associées au scénario
-* Fiche d'informations: consulter fiche administration d'un étudiant/enseignant
+* Fiche d'informations: consulter la fiche d'un étudiant/enseignant
 * Rechercher une personne par compétence (ex : mécanique, électronique, etc.)
 * Rechercher une personne par centre d'intérêts
 

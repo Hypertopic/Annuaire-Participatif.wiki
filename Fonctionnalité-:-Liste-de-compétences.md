@@ -2,7 +2,7 @@
 
 M.Durant vient de finir une formation de 2 semaines sur AngularJS avec 2 de ses collègues Mme Cahier et M.Bic. Afin d'informer l'établissement de ses nouvelles compétences, M.Durant souhaite compléter l'annuaire participatif. Cependant M.Bic ayant attrapé la varicelle à la fin de la première semaine, il n'a pas pu assister à la seconde moitié de la formation.
 
-## [Ajout de compétences]](../issues/2)
+## [Ajout de compétences](../issues/2)
  
 version 0 :
 

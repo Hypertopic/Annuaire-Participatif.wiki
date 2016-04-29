@@ -16,12 +16,12 @@ Michel D est compétent en :
 - Informatique et réseaux
 
 
-#Fonctionnalités associées au scénario
+#Pré requis au scénario
 * Fiche d'informations: consulter la fiche d'un étudiant/enseignant
 * [Rechercher une personne par compétence](../issues/1)  (ex : mécanique, électronique, etc.)
 * [Rechercher une personne par centre d'intérêts](../issues/1) 
 
-#Fonctionnalités d'administration associées au scénario
+#Pré requis au scénario
 * Associer une compétence à quelqu'un
-* Ajouter, modifier, supprimer, réorganiser une compétence
+* [Ajouter une compétence à la liste des compétences](../issues/2) 
 * Ajouter, modifier, supprimer, réorganiser un centre d'intérêt

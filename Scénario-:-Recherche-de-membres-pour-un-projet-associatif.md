@@ -24,4 +24,4 @@ Michel D est compétent en :
 #Pré requis au scénario
 * Associer une compétence à quelqu'un
 * [Ajouter une compétence à la liste des compétences](../issues/2) 
-* Ajouter, modifier, supprimer, réorganiser un centre d'intérêt
+* [Ajouter un centre d'intérêt dans la liste des centres d'intérêts](../issues/14) 

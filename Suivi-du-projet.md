@@ -76,3 +76,15 @@ Cette page a pour but de suivre les évolutions du projet, de justifier les choi
 - Ajout des labels aux fonctionnalités ajoutées dans "Issues"
 - Modifications mineures du scénario _Robotique_
 - Ajout de l'issue "Regarder les coordonnées d'un membre de l'UTT"
+
+## Séance n°5 - Aurélien Benel
+
+**Groupe du jeudi**
+
+- Exercice de présentation orale des deux scénarii à partir des maquettes afin de vérifier que celles-ci étaient complètes
+- Rédaction des [fonctionnalités associées au scénario "Création d'une thèse CIFRE"](https://github.com/Hypertopic/Annuaire-Participatif/wiki/Sc%C3%A9nario-:-Cr%C3%A9ation-d'une-th%C3%A8se-CIFRE)
+- Réalisation d'un [diagramme de cas d'utilisation](https://cacoo.com/diagrams/xsFPfYcqw9nzuqzV) de l'annuaire participatif
+
+**Groupe du vendredi**
+
+TODO

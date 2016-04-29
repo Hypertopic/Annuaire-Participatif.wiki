@@ -4,11 +4,11 @@ Par ailleurs, l'affichage des info-bulles, une fois remplies, encombre la page.
 
 # Fonctionnalité proposée
 ## Description
-Le bût serait de supprimer les info-bulles et de les remplacer par une fiche d'informations qui serait affichable ou non par un simple clic afin d'améliorer la lisibilité de l'affichage des personnes et la compréhension de leurs informations.
+Le bût serait de créer une fiche d'informations qui serait affichable ou non par un simple clic afin d'améliorer la lisibilité de l'affichage des personnes et la compréhension de leurs informations.
 
 ## Ajout/Edition des informations via le profil
 1. L'utilisateur se connecte.
-2. Il va dans son profil.
+2. [Il va dans son profil](../issues/15).
 3. Il remplit les champs du formulaire.
 4. Il valide le formulaire.
 

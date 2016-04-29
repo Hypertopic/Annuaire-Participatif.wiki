@@ -20,12 +20,12 @@ Aurélien BENEL étant spécialisé dans le domaine de l’informatique et non p
 Ensuite, il cherche la personne responsable des thèses CIFRE au niveau administratif. Pour cela, il recherche dans la section "mission de l'utt > valorisation", les personnes indiqués sous le thème "CIFRE". Il choisit donc de [contacter Dora DIOP](../issues/15), responsable administratif des thèses CIFRE à l'UTT.
 
 #Fontionnalités déjà disponibles associées au scénario:
-* Associer quelqu'un à une compétence
+* [Associer quelqu'un à une compétence](../issues/2)
 * Ajouter, modifier, supprimer une compétence
-* Rechercher des personnes par compétence (ex : mécanique, électronique, etc.)
+* [Rechercher des personnes par compétence (ex : mécanique, électronique, etc.)](../issues/1)
 * Ajouter, modifier, supprimer une filière (ou par UV)
 * Rechercher des enseignants par filière (ou par UV)
 
 #Fontionnalités à développer associées au scénario:
-* Fiche d'informations: étudiant ET enseignant
+* [Fiche d'informations: étudiant ET enseignant](../issues/11)
 * Affichage en mosaïque pour les profils (et ajouter photo)

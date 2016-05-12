@@ -10,9 +10,11 @@ Ensuite, il cherche la personne responsable des thèses CIFRE au niveau administ
 #####[Consulter le profil d'une personne en fonction de sa photo](../issues/10)
 #####[Consulter le profil d'une personne](../issues/11)
 #####[Afficher la photo d'une personne sur son profil](../issues/15)
+#####[Récupérer le profil d'un membre de l'UTT sur LDAP](../issues/18)
 Il choisit donc de contacter Dora DIOP, responsable administratif des thèses CIFRE à l'UTT.
 
 #Scénario pour pré-requis:
 
 #####[Consulter la liste des personnes par type](../issues/1)
+#####[Récupérer la liste des personnes contenu dans LDAP](../issues/13)
 Supposons que Aurélien BENEL connaisse quelqu'un pour la thèse CIFRE mais qu'il ne sait pas où il travaille (ni ses compétences, ni ses centres d'intérêts), il consulte alors la liste de tous les enseignants pour le trouver.

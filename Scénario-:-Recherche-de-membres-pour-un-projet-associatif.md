@@ -2,7 +2,7 @@
 
 #Scénario: Recherche de membres pour un projet associatif
 
-##### [Rechercher les personnes suivant leur affiliation/service/compétence/centre d'intérêt (par attributs)](../issues/16)
+##### [Rechercher les personnes suivant leur affiliation / service / compétences / centre(s) d'intérêt(s) (par attributs)](../issues/16)
 Dans le cadre de l'association _Robotik_, Mario L., étudiant en _ISI_, ne dispose pas de toutes les compétences nécessaires pour mener à terme le projet qu'il souhaite réaliser. Il cherche ainsi au sein de l'_UTT_ un enseignant-chercheur expert en mécanique et deux étudiants compétents dans le domaine des matériaux. Mario L. se rend sur l'annuaire participatif afin de rechercher les membres de sa future équipe de travail en fonction de leur domaine de compétences.
 
 

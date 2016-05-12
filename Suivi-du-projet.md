@@ -95,7 +95,7 @@ TODO
 
 - Modifications apportées aux fonctionnalités sur les post-its en fonction des dernières évolutions du [diagramme de cas d'utilisation](https://cacoo.com/diagrams/xsFPfYcqw9nzuqzV)
 - Evaluation de la qualité des [tests de recette](https://github.com/Hypertopic/Agorae/pulls?q=is%3Aopen+is%3Apr) de la plateforme Agorae et tri en fonction des fonctionnalités définies précédemment
-- Evolution des scénarii [Création d'une thèse CIFRE](https://github.com/Hypertopic/Annuaire-Participatif/wiki/Sc%C3%A9nario-:-Cr%C3%A9ation-d'une-th%C3%A8se-CIFRE) et [Recherche de membres pour un projet associatif](https://github.com/Hypertopic/Annuaire-Participatif/wiki/Sc%C3%A9nario-:-Recherche-de-membres-pour-un-projet-associatif) : ajout de liens vers les [fonctionnalités]https://github.com/Hypertopic/Annuaire-Participatif/issues)
+- Evolution des scénarii [Création d'une thèse CIFRE](https://github.com/Hypertopic/Annuaire-Participatif/wiki/Sc%C3%A9nario-:-Cr%C3%A9ation-d'une-th%C3%A8se-CIFRE) et [Recherche de membres pour un projet associatif](https://github.com/Hypertopic/Annuaire-Participatif/wiki/Sc%C3%A9nario-:-Recherche-de-membres-pour-un-projet-associatif) : ajout de liens vers les [fonctionnalités](https://github.com/Hypertopic/Annuaire-Participatif/issues)
 
 **Groupe du vendredi**
 

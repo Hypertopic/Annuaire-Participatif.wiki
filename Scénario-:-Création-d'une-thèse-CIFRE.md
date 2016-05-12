@@ -16,5 +16,5 @@ Il choisit donc de contacter Dora DIOP, responsable administratif des thèses CI
 #Scénario pour pré-requis
 
 #####[Consulter la liste des personnes par type](../issues/1)
-#####[Récupérer la liste des personnes contenu dans LDAP](../issues/13)
+#####[Récupérer la liste des personnes enregistrées dans LDAP](../issues/13)
 Supposons que Aurélien BENEL connaisse quelqu'un pour la thèse CIFRE mais qu'il ne sait pas où il travaille (ni ses compétences, ni ses centres d'intérêts), il consulte alors la liste de tous les enseignants pour le trouver.

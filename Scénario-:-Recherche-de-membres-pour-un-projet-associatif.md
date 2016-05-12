@@ -22,6 +22,6 @@ Michel D est compétent en :
 #####[Enrichir son profil avec une compétence / centre d'intérêt existant](../issues/17)
 En consultant son profil, Michel D constate qu'il peut choisir des compétences existantes. Ainsi, il ajoute des compétences qui existe à son profil.
 
-#####[Ajouter une compétence dans la liste des compétences](../issues/2)
-#####[Ajouter un centre d'intérêt dans la liste des centres d'intérêts](../issues/14)
+#####[Ajouter une compétence à la liste des compétences](../issues/2)
+#####[Ajouter un centre d'intérêt à la liste des centres d'intérêts](../issues/14)
 Malheureusement, parmi la liste de compétence disponible, il ne voit pas la compétence "Systèmes embarqués". Il se rend donc dans la liste des compétences pour ajouter cette compétence (et l'ajouter à son profil par la suite).

@@ -11,11 +11,17 @@ Dans le cadre de l'association _Robotik_, Mario L., étudiant en _ISI_, ne dispo
 #####[Afficher la photo d'une personne sur son profil](../issues/15)
 A partir de la liste de résultats, il contacte Michel D.(Enseignant chercheur) et les deux étudiants dont 
 Clément F.T, étudiant en SRT3 ainsi que Aurélien L. étudiant en SRT1) par mail / téléphone selon les informations disponibles sur leur profil.
-
-#####[Enrichir son profil avec une compétence existante](../issues/17)
-#####[Ajouter un centre d'intérêt dans la liste des centres d'intérêts](../issues/14)
 Michel D est compétent en : 
 - Traitement du signal et des images en temps réel
 - Systèmes embarqués
 - Génie Electrique et Automatique
 - Informatique et réseaux
+
+#Scénario pour pré-requis:
+
+#####[Enrichir son profil avec une compétence/centre d'intérêt existant](../issues/17)
+En consultant son profil, Michel D constate qu'il peut choisir des compétences existantes. Ainsi, il ajoute des compétences qui existe à son profil.
+
+#####[Ajouter une compétence dans la liste des compétences](../issues/2)
+#####[Ajouter un centre d'intérêt dans la liste des centres d'intérêts](../issues/14)
+Malheureusement, parmi la liste de compétence disponible, il ne voit pas la compétence "Systèmes embarqués". Il se rend donc dans la liste des compétences pour ajouter cette compétence (et l'ajouter à son profil par la suite).

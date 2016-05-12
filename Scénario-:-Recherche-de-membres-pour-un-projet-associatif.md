@@ -19,7 +19,7 @@ Michel D est compétent en :
 
 #Scénario pour pré-requis:
 
-#####[Enrichir son profil avec une compétence/centre d'intérêt existant](../issues/17)
+#####[Enrichir son profil avec une compétence / centre d'intérêt existant](../issues/17)
 En consultant son profil, Michel D constate qu'il peut choisir des compétences existantes. Ainsi, il ajoute des compétences qui existe à son profil.
 
 #####[Ajouter une compétence dans la liste des compétences](../issues/2)

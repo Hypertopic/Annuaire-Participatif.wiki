@@ -94,9 +94,9 @@ TODO
 **Groupe du jeudi**
 
 - Modifications apportées aux fonctionnalités sur les post-its en fonction des dernières évolutions du [diagramme de cas d'utilisation](https://cacoo.com/diagrams/xsFPfYcqw9nzuqzV)
-- Evaluation de la qualité des [tests de recette](https://github.com/Hypertopic/Agorae/pulls?q=is%3Aopen+is%3Apr) de la plateforme Agorae et tri en fonction des fonctionnalités définies précédemment
+- Evaluation de la qualité des [tests de recette](https://github.com/Hypertopic/Agorae/pulls?q=is%3Aopen+is%3Apr) de la plateforme [Agorae](http://agorae.test.hypertopic.org/) et tri en fonction des fonctionnalités définies précédemment
 - Evolution des scénarii [Création d'une thèse CIFRE](https://github.com/Hypertopic/Annuaire-Participatif/wiki/Sc%C3%A9nario-:-Cr%C3%A9ation-d'une-th%C3%A8se-CIFRE) et [Recherche de membres pour un projet associatif](https://github.com/Hypertopic/Annuaire-Participatif/wiki/Sc%C3%A9nario-:-Recherche-de-membres-pour-un-projet-associatif) : ajout de liens vers les [fonctionnalités](https://github.com/Hypertopic/Annuaire-Participatif/issues)
-- Ajout de scnénarii de pré-requis
+- Rédaction de [scnénarii de pré-requis pour la création d'une thèse CIFRE](https://github.com/Hypertopic/Annuaire-Participatif/wiki/Sc%C3%A9nario-:-Cr%C3%A9ation-d'une-th%C3%A8se-CIFRE#sc%C3%A9nario-pour-pr%C3%A9-requis) et de [scnénarii de pré-requis pour la recherche de membres pour un projet associatif](https://github.com/Hypertopic/Annuaire-Participatif/wiki/Sc%C3%A9nario-:-Recherche-de-membres-pour-un-projet-associatif#sc%C3%A9nario-pour-pr%C3%A9-requis)
 
 **Groupe du vendredi**
 

@@ -87,7 +87,7 @@ Cette page a pour but de suivre les évolutions du projet, de justifier les choi
 
 **Groupe du vendredi**
 
-TODO
+- Scan et ajout des scénarios aux fonctionnalités, ajout des labels aux fonctionnalités dans les "Issues".
 
 ## Séance n°6 - Aurélien Benel
 
@@ -100,4 +100,5 @@ TODO
 
 **Groupe du vendredi**
 
-TODO
+- Envois des mails aux membres de Robotik, Guillaume Ducellier, Dora Diop, Michel Doussot
+- Validations des tests de recettes, mise à jour et pull requests, 

@@ -1,5 +1,5 @@
 #Scénario: Création d'une thèse CIFRE
-La SNCF souhaite réaliser une thèse CIFRE dans le domaine informatique appliquée à la mécanique. Ayant déjà travaillé avec l’UTT sur un sujet de thèse en informatique avec Aurélien BENEL, l'entreprise décide de recontacter ce dernier pour savoir s’il était intéressé par la direction de cette thèse.
+La SNCF souhaite réaliser une thèse CIFRE dans le domaine informatique appliquée à la mécanique. Ayant déjà travaillé avec l’UTT sur un sujet de thèse en informatique avec Aurélien BENEL, l'entreprise décide de recontacter ce dernier pour savoir s’il est intéressé par la direction de cette thèse.
 
 #####[Rechercher les intervenants d'une filière](../issues/12)
 Aurélien BENEL étant spécialisé dans le domaine de l’informatique et non pas en en mécanique il décide de rechercher des enseignants de la filière "Technologie de l'information pour la mécanique" (TIM) qui seraient plus apte à diriger cette thèse CIFRE. Pour cela Aurélien BENEL décide d’utiliser l’annuaire participatif et décide de rechercher les enseignants de la filière TIM. Aurélien BENEL trouve plusieurs enseignants dans cette filière et décide de contacter Guillaume DUCELLIER, enseignant-chercheur dans la filière TIM.

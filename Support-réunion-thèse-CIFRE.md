@@ -1,6 +1,6 @@
 # Présentations personnelles
 
-* Groupe de travail formé en début de semestre P16 constitué de 12 étudiants de la filière _Management de Projets Logiciels_, branche _Informatique et Systèmes d'Information_
+* Groupe de travail formé en début de semestre P16 et constitué de 12 étudiants de la filière _Management de Projets Logiciels_, branche _Informatique et Systèmes d'Information_
 * Tour de table et présentation personnelle avec nom, prénom de chaque étudiant
 
 # Contexte et objectifs du projet
@@ -17,7 +17,7 @@
 # Priorité des fonctionnalités
 
 * Définition de 11 fonctionnalités à partir du scénario présenté
-* Priorisation de ces fonctionnalités en fonction de la valeur métier (car la gestion du projet est agile) :
+* Priorisation de ces fonctionnalités en fonction de leur valeur métier (car la gestion du projet est agile) :
 
 1. Récupérer le profil d'un membre de l'UTT sur LDAP
 2. Enrichir son profil avec une compétence / centre d'intérêt existant

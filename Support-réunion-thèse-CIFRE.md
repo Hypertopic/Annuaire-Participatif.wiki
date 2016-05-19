@@ -33,7 +33,7 @@
 
 Les fonctionnalités 1, 2, 6 et 10 sont des pré-requis à d'autres fonctionnalités, elles seront donc traitées en priorité.
 
-# Discussion avec clients
+# Discussion avec les clients
 
 * Que pensez-vous de cette proposition de solution ? Intérêt ? Améliorations ? Incohérences éventuelles ?
 * A quelle fréquence pensez-vous utiliser cet outil ?

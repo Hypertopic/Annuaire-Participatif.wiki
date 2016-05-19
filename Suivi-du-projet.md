@@ -109,7 +109,7 @@ Cette page a pour but de suivre les évolutions du projet, de justifier les choi
 
 **Groupe du jeudi**
 
-- Préparation de la réunion à venir avec les clients concernés par le [scénario de la thèse CIFRE](https://github.com/Hypertopic/Annuaire-Participatif/wiki/Sc%C3%A9nario-:-Cr%C3%A9ation-d'une-th%C3%A8se-CIFRE) :
+- Préparation de la réunion à venir avec les clients concernés par le [scénario de la thèse CIFRE](https://github.com/Hypertopic/Annuaire-Participatif/wiki/Sc%C3%A9nario-:-Cr%C3%A9ation-d'une-th%C3%A8se-CIFRE)
 
      - Dernières corrections apportées aux maquettes
      - Rédaction d'un [support de la réunion](https://github.com/Hypertopic/Annuaire-Participatif/wiki/Support-r%C3%A9union-th%C3%A8se-CIFRE) : structure générale de la présentation, points essentiels à aborder, questions à poser aux clients...

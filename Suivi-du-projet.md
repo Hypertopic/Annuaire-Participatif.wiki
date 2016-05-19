@@ -102,5 +102,18 @@ Cette page a pour but de suivre les évolutions du projet, de justifier les choi
 
 **Groupe du vendredi**
 
-- Envois des mails aux membres de Robotik, Guillaume Ducellier, Dora Diop, Michel Doussot
-- Validations des tests de recettes, mise à jour et pull requests, 
+- Envoi des mails aux membres de Robotik, Guillaume Ducellier, Dora Diop, Michel Doussot
+- Validations des tests de recettes, mise à jour et pull requests
+
+## Séance n°7 - Aurélien Benel
+
+**Groupe du jeudi**
+
+- Préparation de la réunion à venir avec les clients concernés par le scénario de la thèse CIFRE
+- Dernières corrections apportées aux maquettes
+- Rédaction d'un [support de la réunion](https://github.com/Hypertopic/Annuaire-Participatif/wiki/Support-r%C3%A9union-th%C3%A8se-CIFRE) : structure générale de la présentation, points essentiels à aborder, questions à poser aux clients...
+- Attribution de rôles afin que chaque membre du groupe puisse intervenir au moins une fois à l'oral lors de la réunion
+
+**Groupe du vendredi**
+
+TODO

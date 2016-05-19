@@ -14,7 +14,7 @@
 * Tests et ajout de fonctionnalités à une plateforme existante : Agorae
 * Présentation du scénario thèse CIFRE (à imprimer) à l'aide des maquettes
 
-# Priorité des fonctionnalités
+# Fonctionnalités
 
 * Définition de 11 fonctionnalités à partir du scénario présenté
 * Priorisation de ces fonctionnalités en fonction de leur valeur métier (car la gestion du projet est agile) :

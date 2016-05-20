@@ -119,3 +119,5 @@ Cette page a pour but de suivre les évolutions du projet, de justifier les choi
 
 - Mise en ligne du  [compte rendu](https://github.com/Hypertopic/Annuaire-Participatif/wiki/Compte-rendu-réunion-du-20-mai-(avec-Guillaume-Ducellier,-Dora-Diop)) de la réunion
 - Demande d'informations complémentaires à Guillaume Ducellier
+- Complétion du scénario CIFRE selon les besoins exprimés par Guillaume Ducellier
+- Ré-écriture des tests et vérifications du fonctionnement pour Agorae.

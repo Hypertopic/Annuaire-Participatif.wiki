@@ -117,4 +117,5 @@ Cette page a pour but de suivre les évolutions du projet, de justifier les choi
 
 **Groupe du vendredi**
 
-TODO
+- Mise en ligne du  [compte rendu](https://github.com/Hypertopic/Annuaire-Participatif/wiki/Compte-rendu-réunion-du-20-mai-(avec-Guillaume-Ducellier,-Dora-Diop)) de la réunion
+- Demande d'informations complémentaires à Guillaume Ducellier

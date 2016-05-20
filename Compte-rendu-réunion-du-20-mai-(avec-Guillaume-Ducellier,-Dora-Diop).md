@@ -73,3 +73,13 @@ Dora Diop commence ensuite à discuter avec l’entreprise et l’enseignant pou
 - Théâtre
 - Œnologie
 - Jeux vidéo
+
+## Complement d'information :
+
+De M. Guillaume Ducellier :
+> Les quelques mots clés attendus d'un futur doctorant dans mon domaine :
+> - traitement de données hétérogènes (BdD relationnelle, no-sql, autre...)
+> - Modélisation de Système d'information (UML, autre...)
+> - scénarisation des processus métiers
+> - technologies mobiles
+> - interopérabilité des systèmes d'information.

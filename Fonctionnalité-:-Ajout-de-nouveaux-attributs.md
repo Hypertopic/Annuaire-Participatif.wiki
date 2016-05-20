@@ -1,1 +1,2 @@
-srr
+#Description
+L'étudiant Baptiste B. souhaite enrichir son profil afin d'être contacté le plus rapidement possible. Il se rend donc sur l'annuaire participatif pour consulter sa fiche en mode édition afin d'ajouter un certains nombre d'attribut. Il renseigne donc son numéro de téléphone et l'email de la personne de référence. 

@@ -2,7 +2,11 @@
 La SNCF souhaite réaliser une thèse CIFRE dans le domaine informatique appliquée à la mécanique. Ayant déjà travaillé avec l’UTT sur un sujet de thèse en informatique avec Aurélien BENEL, l'entreprise décide de recontacter ce dernier pour savoir s’il est intéressé par la direction de cette thèse.
 
 #####[Rechercher les intervenants d'une filière](../issues/12)
-Aurélien BENEL étant spécialisé dans le domaine de l’informatique et non pas en en mécanique il décide de rechercher des enseignants de la filière "Technologie de l'information pour la mécanique" (TIM) qui seraient plus apte à diriger cette thèse CIFRE. Pour cela Aurélien BENEL décide d’utiliser l’annuaire participatif et décide de rechercher les enseignants de la filière TIM. Aurélien BENEL trouve plusieurs enseignants dans cette filière et décide de contacter Guillaume DUCELLIER, enseignant-chercheur dans la filière TIM.
+Aurélien B. étant spécialisé dans le domaine de l’informatique et non pas en en mécanique il décide de rechercher des enseignants de la filière "Technologie de l'information pour la mécanique" (TIM) qui seraient plus apte à diriger cette thèse CIFRE. Pour cela Aurélien B. décide d’utiliser l’annuaire participatif et décide de rechercher les enseignants de la filière TIM. Aurélien B. trouve plusieurs enseignants dans cette filière et décide de contacter Guillaume D., enseignant-chercheur dans la filière TIM.
+
+#####[Rechercher un étudiant à partir de ses compétences ou de ses centres d'intérêt]
+Guillaume D. ne connaissant pas exactement d'étudiant qui correspond aux critères correspondant à la demande de la SNCF décide d'utiliser l'Annuaire Participatif pour trouver les étudiants dont le profil correspond le mieux. Pour cela il utilise les filtres suivants : "SM", "Transport", "Etudiant"; qui lui retourne les étudiants de la filière SM qui sont intéressés par le domaine des transports. Il prend contact avec les conseillers des étudiants dont le profil correspond pour voir lesquels seront les plus intéressés par la thèse CIFRE. Au final, il reste deux étudiants dans la liste qu'il propose à la SNCF pour le choix final. 
+
 
 #####[Rechercher les personnes suivant leur affiliation / service / compétences / centre(s) d'intérêt(s) (par attributs)](../issues/16)
 Ensuite, il cherche la personne responsable des thèses CIFRE au niveau administratif. Pour cela, il recherche dans la section "mission de l'utt > valorisation", les personnes indiqués sous le thème "CIFRE".
@@ -11,10 +15,10 @@ Ensuite, il cherche la personne responsable des thèses CIFRE au niveau administ
 #####[Consulter le profil d'une personne](../issues/11)
 #####[Afficher la photo d'une personne sur son profil](../issues/15)
 #####[Récupérer le profil d'un membre de l'UTT sur LDAP](../issues/18)
-Il choisit donc de contacter Dora DIOP, responsable administratif des thèses CIFRE à l'UTT.
+Il choisit donc de contacter Dora D., responsable administratif des thèses CIFRE à l'UTT.
 
 #Scénario pour pré-requis
 
 #####[Consulter la liste des personnes par type](../issues/1)
 #####[Récupérer la liste des personnes enregistrées dans LDAP](../issues/13)
-Supposons que Aurélien BENEL connaisse quelqu'un pour la thèse CIFRE mais qu'il ne sait pas où il travaille (ni ses compétences, ni ses centres d'intérêts), il consulte alors la liste de tous les enseignants pour le trouver.
+Supposons que Aurélien B. connaisse quelqu'un pour la thèse CIFRE mais qu'il ne sait pas où il travaille (ni ses compétences, ni ses centres d'intérêts), il consulte alors la liste de tous les enseignants pour le trouver.

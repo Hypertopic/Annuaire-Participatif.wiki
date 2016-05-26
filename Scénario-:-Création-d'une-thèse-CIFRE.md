@@ -10,6 +10,7 @@ Aurélien B. étant spécialisé dans le domaine de l’informatique et non pas 
 2. Dans la catégorie _Items_, cliquez sur _Personnels enseignants_
 
 ![Accueil](https://utt.mybalsamiq.com/mockups/4558282.png?key=be4b703ce0c2f0ecc29155fe250da547d17947c8)
+![sd362-m216042912500_0001](https://cloud.githubusercontent.com/assets/9302064/14913319/7bfdc19a-0e02-11e6-9661-5072c2162bf8.jpg)
 
 ***
 

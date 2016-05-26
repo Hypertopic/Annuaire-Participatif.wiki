@@ -1,1 +1,1 @@
-![Accueil](https://utt.mybalsamiq.com/projects/if05-annuaire-participatif/Accueil.jpeg?version=4&etag=80s1imUb3i0j7AQm81Hy3d4eEt4cUimK)
+![Accueil](https://utt.mybalsamiq.com/mockups/4558282.png?key=be4b703ce0c2f0ecc29155fe250da547d17947c8)

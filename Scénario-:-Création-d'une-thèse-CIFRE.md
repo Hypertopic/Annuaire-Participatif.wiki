@@ -4,6 +4,9 @@ La SNCF souhaite réaliser une thèse CIFRE dans le domaine informatique appliqu
 #####[Rechercher les intervenants d'une filière](../issues/12)
 Aurélien B. étant spécialisé dans le domaine de l’informatique et non pas en en mécanique il décide de rechercher des enseignants de la filière "Technologie de l'information pour la mécanique" (TIM) qui seraient plus apte à diriger cette thèse CIFRE. Pour cela Aurélien B. décide d’utiliser l’annuaire participatif et décide de rechercher les enseignants de la filière TIM. Aurélien B. trouve plusieurs enseignants dans cette filière et décide de contacter Guillaume D., enseignant-chercheur dans la filière TIM.
 
+1. Rendez-vous sur l'[annuaire participatif](http://agorae.test.hypertopic.org)
+2. Dans la catégorie _Items_, cliquez sur _Personnels enseignants_
+
 ![Accueil](https://utt.mybalsamiq.com/mockups/4558282.png?key=be4b703ce0c2f0ecc29155fe250da547d17947c8)
 
 #####[Rechercher un étudiant à partir de ses compétences ou de ses centres d'intérêt](../issues/19)

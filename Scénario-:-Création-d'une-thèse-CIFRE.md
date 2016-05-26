@@ -20,6 +20,18 @@ Guillaume D. ne connaissant pas exactement d'étudiant qui correspond aux critè
 #####[Rechercher les personnes suivant leur affiliation / service / compétences / centre(s) d'intérêt(s) (par attributs)](../issues/16)
 Ensuite, il cherche la personne responsable des thèses CIFRE au niveau administratif. Pour cela, il recherche dans la section "mission de l'utt > valorisation", les personnes indiqués sous le thème "CIFRE".
 
+
+***
+
+1. Rendez-vous sur l'[annuaire participatif](http://agorae.test.hypertopic.org)
+2. Dans la catégorie _Points du vue_, cliquez sur _Missions de l'UTT_
+3. Cliquez sur le pôle souhaité (ex : _Valorisation_)
+4. Sélectionnez l'un des thèmes listés (ex : _CIFRE_)
+
+![Personnels Administratifs](https://utt.mybalsamiq.com/mockups/4587917.png?key=22d475ddf5f0dc4013833c84d68eee25c6246fe8)
+
+***
+
 #####[Consulter le profil d'une personne en fonction de sa photo](../issues/10)
 #####[Consulter le profil d'une personne](../issues/11)
 #####[Afficher la photo d'une personne sur son profil](../issues/15)

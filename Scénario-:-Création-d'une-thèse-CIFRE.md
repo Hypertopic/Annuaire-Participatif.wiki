@@ -24,9 +24,9 @@ Ensuite, il cherche la personne responsable des thèses CIFRE au niveau administ
 ***
 
 1. Rendez-vous sur l'[annuaire participatif](http://agorae.test.hypertopic.org)
-2. Dans la catégorie _Points du vue_, cliquez sur _Missions de l'UTT_
-3. Cliquez sur le pôle souhaité (ex : _Valorisation_)
-4. Sélectionnez l'un des thèmes listés (ex : _CIFRE_)
+2. Dans la catégorie _Items_, cliquez sur _Personnels administratifs_
+
+![Accueil](https://utt.mybalsamiq.com/mockups/4558282.png?key=be4b703ce0c2f0ecc29155fe250da547d17947c8)
 
 ![Personnels Administratifs](https://utt.mybalsamiq.com/mockups/4587917.png?key=22d475ddf5f0dc4013833c84d68eee25c6246fe8)
 

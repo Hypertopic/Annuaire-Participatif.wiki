@@ -35,6 +35,17 @@ Ensuite, il cherche la personne responsable des thèses CIFRE au niveau administ
 
 #####[Consulter le profil d'une personne en fonction de sa photo](../issues/10)
 #####[Consulter le profil d'une personne](../issues/11)
+
+
+***
+
+1. Une fois sur la liste des personnes affichées en mosaïque, cliquez sur la photo de la personne recherchée afin d'afficher les informations associées à son profil (service, numéro de téléphone, adresse email...)
+
+![Guillaume Ducellier](https://utt.mybalsamiq.com/mockups/4588047.png?key=602e0f7af3fad04479d6db894d5874e700619f70)
+![Dora Diop](https://utt.mybalsamiq.com/mockups/4587999.png?key=fe6a015574590b0e94a166666ec29cd5f96f3962)
+
+***
+
 #####[Afficher la photo d'une personne sur son profil](../issues/15)
 #####[Récupérer le profil d'un membre de l'UTT sur LDAP](../issues/18)
 Il choisit donc de contacter Dora D., responsable administratif des thèses CIFRE à l'UTT.
@@ -44,4 +55,9 @@ Il choisit donc de contacter Dora D., responsable administratif des thèses CIFR
 #####[Consulter la liste des personnes par type](../issues/1)
 #####[Récupérer la liste des personnes enregistrées dans LDAP](../issues/13)
 Supposons que Aurélien B. connaisse quelqu'un pour la thèse CIFRE mais qu'il ne sait pas où il travaille (ni ses compétences, ni ses centres d'intérêts), il consulte alors la liste de tous les enseignants pour le trouver.
+
+***
+
 ![sd362-m216042912550_0001](https://cloud.githubusercontent.com/assets/9302064/14913302/6413536a-0e02-11e6-87a8-d4a549cca3cb.jpg)
+
+***

@@ -4,6 +4,8 @@ La SNCF souhaite réaliser une thèse CIFRE dans le domaine informatique appliqu
 #####[Rechercher les intervenants d'une filière](../issues/12)
 Aurélien B. étant spécialisé dans le domaine de l’informatique et non pas en en mécanique il décide de rechercher des enseignants de la filière "Technologie de l'information pour la mécanique" (TIM) qui seraient plus apte à diriger cette thèse CIFRE. Pour cela Aurélien B. décide d’utiliser l’annuaire participatif et décide de rechercher les enseignants de la filière TIM. Aurélien B. trouve plusieurs enseignants dans cette filière et décide de contacter Guillaume D., enseignant-chercheur dans la filière TIM.
 
+![](https://cloud.githubusercontent.com/assets/9302064/14913319/7bfdc19a-0e02-11e6-9661-5072c2162bf8.jpg)
+
 #####[Rechercher un étudiant à partir de ses compétences ou de ses centres d'intérêt](../issues/19)
 Guillaume D. ne connaissant pas exactement d'étudiant qui correspond aux critères correspondant à la demande de la SNCF décide d'utiliser l'Annuaire Participatif pour trouver les étudiants dont le profil correspond le mieux. Pour cela il utilise les filtres suivants : "SM", "Transport", "Etudiant"; qui lui retourne les étudiants de la filière SM qui sont intéressés par le domaine des transports. Il prend contact avec les conseillers des étudiants dont le profil correspond pour voir lesquels seront les plus intéressés par la thèse CIFRE. Au final, il reste deux étudiants dans la liste qu'il propose à la SNCF pour le choix final. 
 

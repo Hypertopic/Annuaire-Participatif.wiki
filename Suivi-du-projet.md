@@ -117,7 +117,20 @@ Cette page a pour but de suivre les évolutions du projet, de justifier les choi
 
 **Groupe du vendredi**
 
-- Mise en ligne du  [compte rendu](https://github.com/Hypertopic/Annuaire-Participatif/wiki/Compte-rendu-réunion-du-20-mai-(avec-Guillaume-Ducellier,-Dora-Diop)) de la réunion
+- Mise en ligne du [compte rendu](https://github.com/Hypertopic/Annuaire-Participatif/wiki/Compte-rendu-réunion-du-20-mai-(avec-Guillaume-Ducellier,-Dora-Diop)) de la réunion
 - Demande d'informations complémentaires à Guillaume Ducellier
 - Complétion du scénario CIFRE selon les besoins exprimés par Guillaume Ducellier
 - Ré-écriture des tests et vérifications du fonctionnement pour Agorae.
+
+## Séance n°8 - Aurélien Benel
+
+**Groupe du jeudi**
+
+- Tri et déplacement de certaines fonctionnalités sur le [kanban](https://huboard.com/Hypertopic/Annuaire-Participatif/#/)
+- Ajout d'images (maquettes) et d'instructions au scénario [Création d'une thèse CIFRE](https://github.com/Hypertopic/Annuaire-Participatif/wiki/Scénario-:-Création-d'une-thèse-CIFRE) : les différentes sections du scénario correspondent aux manuels des fonctionnalités
+- Réalisation de [nouvelles maquettes](https://github.com/Hypertopic/Annuaire-Participatif/wiki/MockUps-(image)) sur [Balsamiq](https://www.mybalsamiq.com/login)
+- Réalisation de certains [tests de recette](https://github.com/Hypertopic/Agorae/pulls?q=is%3Aopen+is%3Apr)
+
+**Groupe du vendredi**
+
+TODO

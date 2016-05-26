@@ -128,7 +128,7 @@ Cette page a pour but de suivre les évolutions du projet, de justifier les choi
 
 - Tri et déplacement de certaines fonctionnalités sur le [kanban](https://huboard.com/Hypertopic/Annuaire-Participatif/#/)
 - Ajout d'images (maquettes) et d'instructions au scénario [Création d'une thèse CIFRE](https://github.com/Hypertopic/Annuaire-Participatif/wiki/Scénario-:-Création-d'une-thèse-CIFRE) : les différentes sections du scénario correspondent aux manuels des fonctionnalités
-- Réalisation de [nouvelles maquettes](https://github.com/Hypertopic/Annuaire-Participatif/wiki/MockUps-(image)) sur [Balsamiq](https://www.mybalsamiq.com/login)
+- Création de [nouvelles maquettes](https://github.com/Hypertopic/Annuaire-Participatif/wiki/MockUps-(image)) sur [Balsamiq](https://www.mybalsamiq.com/login)
 - Réalisation de certains [tests de recette](https://github.com/Hypertopic/Agorae/pulls?q=is%3Aopen+is%3Apr)
 
 **Groupe du vendredi**

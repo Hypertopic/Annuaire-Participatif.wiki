@@ -22,3 +22,4 @@ Il choisit donc de contacter Dora D., responsable administratif des thèses CIFR
 #####[Consulter la liste des personnes par type](../issues/1)
 #####[Récupérer la liste des personnes enregistrées dans LDAP](../issues/13)
 Supposons que Aurélien B. connaisse quelqu'un pour la thèse CIFRE mais qu'il ne sait pas où il travaille (ni ses compétences, ni ses centres d'intérêts), il consulte alors la liste de tous les enseignants pour le trouver.
+![sd362-m216042912550_0001](https://cloud.githubusercontent.com/assets/9302064/14913302/6413536a-0e02-11e6-87a8-d4a549cca3cb.jpg)

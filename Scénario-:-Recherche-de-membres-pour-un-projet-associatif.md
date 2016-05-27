@@ -22,6 +22,13 @@ Michel D est compétent en :
 #####[Enrichir son profil avec une compétence / centre d'intérêt existant](../issues/17)
 En consultant son profil, Michel D se rend compte qu'il manque certaines de ses compétences acquises. Il décide donc d'ajouter les différentes compétences dont il dispose à son profil (et profite pour ajouter des références permettant de confirmer ses compétences et valider ses niveaux de compétences).
 
+#####[Ajouter une ressource secondaire](../issues/20)
+Michel D souhaite enrichir son profil afin d'être contacté le plus rapidement possible. Il se rend donc sur l'annuaire participatif pour consulter sa fiche en mode édition afin d'ajouter différente ressources tel que : 
+- Un lien vers son profil Linkedin
+- Un lien vers son Chanel Youtube (Il a mis en ligne des tutoriels de certaines des compétences acquises après des recherches)
+- Des liens vers les profils Linkedin de ses recommandations
+- etc.
+
 #####[Ajouter une compétence à la liste des compétences](../issues/2)
 Malheureusement, parmi la liste de compétence disponible, il ne voit pas la compétence "Systèmes embarqués". Il se rend donc dans la liste des compétences pour ajouter cette compétence (et l'ajouter à son profil par la suite).
 

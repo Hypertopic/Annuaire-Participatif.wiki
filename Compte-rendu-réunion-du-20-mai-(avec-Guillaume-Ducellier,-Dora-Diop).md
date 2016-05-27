@@ -67,9 +67,9 @@ Dora Diop commence ensuite à discuter avec l’entreprise et l’enseignant pou
 
 **Loisirs, centres d’intérêts (lister les associations, reformuler les noms)**
 
-- Robotique
-- Photographie
-- Sport
+- Robotique / Robotik
+- Photographie / Argentique
+- Sport / RUTT
 - Théâtre
 - Œnologie
 - Jeux vidéo

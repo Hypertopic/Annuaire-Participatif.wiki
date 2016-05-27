@@ -23,5 +23,7 @@ Michel D est compétent en :
 En consultant son profil, Michel D constate qu'il peut choisir des compétences existantes. Ainsi, il ajoute des compétences qui existe à son profil.
 
 #####[Ajouter une compétence à la liste des compétences](../issues/2)
-#####[Ajouter un centre d'intérêt à la liste des centres d'intérêts](../issues/14)
 Malheureusement, parmi la liste de compétence disponible, il ne voit pas la compétence "Systèmes embarqués". Il se rend donc dans la liste des compétences pour ajouter cette compétence (et l'ajouter à son profil par la suite).
+
+#####[Ajouter un centre d'intérêt à la liste des centres d'intérêts](../issues/14)
+Il ne trouve pas dans la liste des centres d'intérêts disponible "Robotique". Il se rend donc dans la liste des centres d'intérêts pour ajouter le centre d'intérêt et l'ajouter ensuite à son profil.

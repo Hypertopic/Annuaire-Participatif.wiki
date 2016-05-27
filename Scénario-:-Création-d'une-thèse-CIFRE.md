@@ -53,6 +53,8 @@ Il choisit donc de contacter Dora D., responsable administratif des thèses CIFR
 #Scénario pour pré-requis
 
 #####[Consulter la liste des personnes par type](../issues/1)
+Dora D. désire connaître des personnes compétentes dans le domaine de l'informatique appliqué à la mécanique. Elle se connecte à l'annuaire participatif afin de faire une recherche sur la compétence mécanique. Elle obtient la liste des personnes correspondant à sa recherche.
+
 #####[Récupérer la liste des personnes enregistrées dans LDAP](../issues/13)
 Supposons que Aurélien B. connaisse quelqu'un pour la thèse CIFRE mais qu'il ne sait pas où il travaille (ni ses compétences, ni ses centres d'intérêts), il consulte alors la liste de tous les enseignants pour le trouver.
 

@@ -7,6 +7,7 @@ Aurélien B. étant spécialisé dans le domaine de l’informatique et non pas 
 ***
 
 1 - Rendez-vous sur l'[annuaire participatif](http://agorae.test.hypertopic.org)
+
 2 - Dans la catégorie _Items_, cliquez sur _Personnels enseignants_
 
 ![Accueil](https://utt.mybalsamiq.com/mockups/4558282.png?key=be4b703ce0c2f0ecc29155fe250da547d17947c8)

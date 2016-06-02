@@ -37,15 +37,23 @@ Guillaume D. ne connaissant pas exactement d'étudiant qui correspond aux critè
 
 1 - Rendez-vous sur l'[annuaire participatif](http://agorae.test.hypertopic.org)
 
-2 - Dans la catégorie _Items_, cliquez sur _Etudiants_
+2 - Dans la catégorie _Points de vue_, cliquez sur _Compétences_
 
 ![Accueil](https://utt.mybalsamiq.com/mockups/4558282.png?key=be4b703ce0c2f0ecc29155fe250da547d17947c8)
 
-3 - Cliquez sur la photo / le nom de l'étudiant recherché
+3 - Sélectionnez la compétence souhaitée parmi celles proposées dans la liste
 
-![Etudiants](https://utt.mybalsamiq.com/mockups/4591399.png?key=96d96ff63638ee6f35161d8833e6053422765727)
+![Compétences](https://utt.mybalsamiq.com/mockups/4613818.png?key=16d745d9936544b63b8bd49ffb3e2d3b0fc1349f)
 
-4 - Retrouvez toutes les informations associées à l'étudiant sélectionné : la formation suivie au sein de l'école, ses compétences, ses loisirs, les UV suivies ce semestre, ses projets... Contactez-le facilement par mail ou par téléphone
+4 - Cliquez sur le thème associé à la compétence choisie
+
+![Informatique](https://utt.mybalsamiq.com/mockups/4613889.png?key=1c1c8321428e60ba0932d2c28291da9c0d9da029)
+
+5 - La liste des étudiants compétents dans le thème sélectionné s'affiche. Cliquez sur la photo / le nom de l'un des étudiants
+
+![Logiciel](https://utt.mybalsamiq.com/mockups/4613927.png?key=a0a0dcc6eef091deeef283f0efcf735caaaef2b1)
+
+6 - Retrouvez toutes les informations associées à l'étudiant sélectionné : la formation suivie au sein de l'école, ses compétences, ses loisirs, les UV suivies ce semestre, ses projets... Contactez-le facilement par mail ou par téléphone
 
 ![Etienne Cunin](https://utt.mybalsamiq.com/mockups/4591452.png?key=db125ffdaa0dc0550653d01f5a412a8cb1cc4771)
 

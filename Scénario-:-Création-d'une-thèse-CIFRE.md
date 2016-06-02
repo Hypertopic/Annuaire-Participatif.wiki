@@ -60,7 +60,7 @@ Guillaume D. ne connaissant pas exactement d'étudiant qui correspond aux critè
 ***
 
 #####[Rechercher les personnes suivant leur affiliation / service / compétences / centre(s) d'intérêt(s) (par attributs)](../issues/16)
-Ensuite, il cherche la personne responsable des thèses CIFRE au niveau administratif. Pour cela, il recherche dans la section "mission de l'utt > valorisation", les personnes indiqués sous le thème "CIFRE".
+Ensuite, il cherche la personne responsable des thèses CIFRE au niveau administratif.
 
 1 - Rendez-vous sur l'[annuaire participatif](http://agorae.test.hypertopic.org)
 
@@ -80,13 +80,9 @@ Ensuite, il cherche la personne responsable des thèses CIFRE au niveau administ
 
 ![CIFRE](https://utt.mybalsamiq.com/mockups/4613770.png?key=fdbf9e7c7c006d8f48533b5b5307bd96053d3906)
 
-6 - Retrouvez toutes les informations associées à la personne sélectionnée : sa fonction au sein de l'école, ses compétences, ses projets... Contactez-le facilement par mail ou par téléphone
+6 - Retrouvez toutes les informations associées au membre du personnel administratif sélectionné : sa fonction au sein de l'école, ses compétences, ses projets... Contactez-le facilement par mail ou par téléphone ou rencontrez-le directement dans son bureau
 
 ![Dora Diop](https://utt.mybalsamiq.com/mockups/4587999.png?key=fe6a015574590b0e94a166666ec29cd5f96f3962)
-
-OU
-
-
 
 ***
 
@@ -106,6 +102,8 @@ OU
 ![Personnels enseignants](https://utt.mybalsamiq.com/mockups/4587974.png?key=ce13306a08f280c3af6431f8691e1eb7fdfd5c26)
 OU
 ![Etudiants](https://utt.mybalsamiq.com/mockups/4591399.png?key=96d96ff63638ee6f35161d8833e6053422765727)
+
+4 - Retrouvez toutes les informations associées à la personne sélectionnée : sa fonction au sein de l'école, ses compétences, ses projets... Contactez-le facilement par mail ou par téléphone (ou rencontrez-le directement dans son bureau dans le cas d'un personnel enseignant / administratif
 
 ![Dora Diop](https://utt.mybalsamiq.com/mockups/4587999.png?key=fe6a015574590b0e94a166666ec29cd5f96f3962)
 OU

@@ -23,7 +23,7 @@ Il trouve plusieurs enseignants compétents en informatique et en mécanique, do
 
 5 - Sélectionnez la filière correspondant au domaine de compétences recherché
 
-![SM](https://utt.mybalsamiq.com/mockups/4613815.png?key=af64343fd32561db8fe328dd8c5664a174998d17)
+![SM](https://utt.mybalsamiq.com/mockups/4614053.png?key=a6afe56489b508e0101888fe843576a13c460c60)
 
 6 - La liste des personnes enseignant dans la filière sélectionnée s'affiche. Cliquez sur la photo / le nom de l'un des membres du personnel enseignant
 

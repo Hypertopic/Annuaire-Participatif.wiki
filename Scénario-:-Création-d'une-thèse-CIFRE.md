@@ -1,8 +1,11 @@
-#Scénario: Création d'une thèse CIFRE
-La SNCF souhaite réaliser une thèse CIFRE dans le domaine informatique appliquée à la mécanique. Ayant déjà travaillé avec l’UTT sur un sujet de thèse en informatique avec Aurélien BENEL, l'entreprise décide de recontacter ce dernier pour savoir s’il est intéressé par la direction de cette thèse.
+#Scénario : Création d'une thèse CIFRE
+
+La _SNCF_ souhaite réaliser une thèse CIFRE dans le domaine de l'informatique appliquée à la mécanique. Ayant déjà travaillé avec l’UTT sur un sujet de thèse en informatique avec Aurélien B., enseignant dans cette école, l'entreprise décide de contacter ce dernier pour savoir s’il serait de nouveau intéressé par la direction de cette thèse.
 
 #####[Rechercher les intervenants d'une filière](../issues/12)
-Aurélien B. étant spécialisé dans le domaine de l’informatique et non pas en en mécanique il décide de rechercher des enseignants de la filière "Technologie de l'information pour la mécanique" (TIM) qui seraient plus apte à diriger cette thèse CIFRE. Pour cela Aurélien B. décide d’utiliser l’annuaire participatif et décide de rechercher les enseignants de la filière TIM. Aurélien B. trouve plusieurs enseignants dans cette filière et décide de contacter Guillaume D., enseignant-chercheur dans la filière TIM.
+Aurélien B. est spécialisé dans le domaine de l’informatique, et non en mécanique.
+A l'aide de l'annuaire participatif, il recherche alors des enseignants de la filière _Technologie de l'information pour la mécanique_ (_TIM_) qui seraient plus aptes à diriger cette thèse CIFRE.
+Il trouve plusieurs enseignants compétents en informatique et en mécanique, dont Guillaume D., enseignant-chercheur dans la filière _TIM_, qu'il contacte grâce à l'adresse mail disponible sur son profil.
 
 1 - Rendez-vous sur l'[annuaire participatif](http://agorae.test.hypertopic.org)
 
@@ -33,7 +36,7 @@ Aurélien B. étant spécialisé dans le domaine de l’informatique et non pas 
 ***
 
 #####[Rechercher un étudiant à partir de ses compétences ou de ses centres d'intérêt](../issues/19)
-Guillaume D. ne connaissant pas exactement d'étudiant qui correspond aux critères correspondant à la demande de la SNCF décide d'utiliser l'Annuaire Participatif pour trouver les étudiants dont le profil correspond le mieux. Pour cela il utilise les filtres suivants : "SM", "Transport", "Etudiant"; qui lui retourne les étudiants de la filière SM qui sont intéressés par le domaine des transports. Il prend contact avec les conseillers des étudiants dont le profil correspond pour voir lesquels seront les plus intéressés par la thèse CIFRE. Au final, il reste deux étudiants dans la liste qu'il propose à la SNCF pour le choix final. 
+Guillaume D. ne connaissant pas exactement d'étudiant correspondant à la demande de la _SNCF_, il utilise l'annuaire participatif pour trouver les étudiants dont le profil correspond le mieux. Pour cela, il utilise les filtres suivants : "SM", "Transport", "Etudiant"; qui lui retourne les étudiants de la filière SM qui sont intéressés par le domaine des transports. Il prend contact avec les conseillers des étudiants dont le profil correspond pour voir lesquels seront les plus intéressés par la thèse CIFRE. Au final, il reste deux étudiants dans la liste qu'il propose à la SNCF pour le choix final. 
 
 1 - Rendez-vous sur l'[annuaire participatif](http://agorae.test.hypertopic.org)
 

@@ -57,7 +57,7 @@ A l'aide de l'annuaire participatif, il trouve des étudiants de la filière SM 
 
 ![Logiciel](https://utt.mybalsamiq.com/mockups/4613927.png?key=a0a0dcc6eef091deeef283f0efcf735caaaef2b1)
 
-6 - Retrouvez toutes les informations associées à la personne sélectionnée : ses compétences, ses centres d’intérêts, les UV suivies / enseignées ce semestre, ses projets... Contactez-le facilement par mail ou par téléphone
+6 - Retrouvez toutes les informations associées à la personne sélectionnée : ses compétences, ses centres d’intérêts, les UV suivies / enseignées ce semestre, ses projets... Contactez-le facilement par mail ou par téléphone (ou rencontrez-le directement dans son bureau dans le cas d'un personnel enseignant / administratif)
 
 ![Etienne Cunin](https://utt.mybalsamiq.com/mockups/4591452.png?key=db125ffdaa0dc0550653d01f5a412a8cb1cc4771)
 

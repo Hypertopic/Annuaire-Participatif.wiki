@@ -60,6 +60,6 @@ Supposons que Aurélien B. connaisse quelqu'un pour la thèse CIFRE mais qu'il n
 
 ***
 
-![Guillaume Ducellier](https://utt.mybalsamiq.com/mockups/4588047.png?key=602e0f7af3fad04479d6db894d5874e700619f70)
+![Personnels enseignants](https://utt.mybalsamiq.com/mockups/4587974.png?key=ce13306a08f280c3af6431f8691e1eb7fdfd5c26)
 
 ***

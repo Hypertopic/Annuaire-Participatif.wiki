@@ -141,7 +141,7 @@ Dora D. se connecte à l'annuaire participatif  afin de consulter la liste des p
 
 ![Ingénierie numérique](https://utt.mybalsamiq.com/mockups/4613925.png?key=6816255c5de6ff893e64240e6ffbf16019826972)
 
-6 - Retrouvez toutes les informations associées à la personne sélectionnée : ses compétences, ses centres d’intérêts, les UV suivies ce semestre, ses projets... Contactez-le facilement par mail ou par téléphone (ou rencontrez-le directement dans son bureau dans le cas d'un personnel enseignant / administratif)
+6 - Retrouvez toutes les informations associées à la personne sélectionnée : ses compétences, ses centres d’intérêts, les UV suivies / enseignées ce semestre, ses projets... Contactez-le facilement par mail ou par téléphone (ou rencontrez-le directement dans son bureau dans le cas d'un personnel enseignant / administratif)
 
 ![Guillaume Ducellier](https://utt.mybalsamiq.com/mockups/4588047.png?key=602e0f7af3fad04479d6db894d5874e700619f70)
 

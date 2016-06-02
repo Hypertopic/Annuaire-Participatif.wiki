@@ -16,7 +16,7 @@ Aurélien B. étant spécialisé dans le domaine de l’informatique et non pas 
 
 ![Personnels enseignants](https://utt.mybalsamiq.com/mockups/4587974.png?key=ce13306a08f280c3af6431f8691e1eb7fdfd5c26)
 
-4 - Retrouvez toutes les informations associées à l'enseignant sélectionné : sa fonction au sein de l'école, ses compétences, ses projets... Contactez-le facilement par mail ou téléphone, ou rencontrez-le directement dans son bureau
+4 - Retrouvez toutes les informations associées à l'enseignant sélectionné : sa fonction au sein de l'école, ses compétences, ses projets... Contactez-le facilement par mail ou par téléphone, ou rencontrez-le directement dans son bureau
 
 ![Guillaume Ducellier](https://utt.mybalsamiq.com/mockups/4588047.png?key=602e0f7af3fad04479d6db894d5874e700619f70)
 
@@ -37,7 +37,7 @@ Guillaume D. ne connaissant pas exactement d'étudiant qui correspond aux critè
 
 ![Etudiants](https://utt.mybalsamiq.com/mockups/4591399.png?key=96d96ff63638ee6f35161d8833e6053422765727)
 
-4 - Retrouvez toutes les informations associées à l'étudiant sélectionné : la formation suivie au sein de l'école, ses compétences, ses loisirs, les UV suivies ce semestre, ses projets... Contactez-le facilement par mail ou téléphone
+4 - Retrouvez toutes les informations associées à l'étudiant sélectionné : la formation suivie au sein de l'école, ses compétences, ses loisirs, les UV suivies ce semestre, ses projets... Contactez-le facilement par mail ou par téléphone
 
 ![Etienne Cunin](https://utt.mybalsamiq.com/mockups/4591452.png?key=db125ffdaa0dc0550653d01f5a412a8cb1cc4771)
 

@@ -64,7 +64,7 @@ A l'aide de l'annuaire participatif, il trouve des étudiants de la filière SM 
 ***
 
 #####[Rechercher les personnes suivant leur affiliation / service / compétences / centre(s) d'intérêt(s) (par attributs)](../issues/16)
-Guillaume D. cherche ensuite la personne responsable des thèses CIFRE au niveau administratif.
+Guillaume D. cherche ensuite la personne responsable des thèses CIFRE au niveau administratif. A l'aide de l'annuaire participatif, il prend contact avec Dora D., responsable administratif des thèses CIFRE à l'UTT.
 
 1 - Rendez-vous sur l'[annuaire participatif](http://agorae.test.hypertopic.org)
 
@@ -92,6 +92,7 @@ Guillaume D. cherche ensuite la personne responsable des thèses CIFRE au niveau
 
 #####[Consulter le profil d'une personne en fonction de sa photo](../issues/10)
 #####[Consulter le profil d'une personne](../issues/11)
+#####[Afficher la photo d'une personne sur son profil](../issues/15)
 
 1 - Rendez-vous sur l'[annuaire participatif](http://agorae.test.hypertopic.org)
 
@@ -117,9 +118,7 @@ OU
 
 ***
 
-#####[Afficher la photo d'une personne sur son profil](../issues/15)
 #####[Récupérer le profil d'un membre de l'UTT sur LDAP](../issues/18)
-Il choisit donc de contacter Dora D., responsable administratif des thèses CIFRE à l'UTT.
 
 #Scénario pour pré-requis
 

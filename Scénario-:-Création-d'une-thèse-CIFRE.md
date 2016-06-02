@@ -121,7 +121,7 @@ OU
 #Scénario pour pré-requis
 
 #####[Consulter la liste des personnes par type](../issues/1)
-Dora D. se connecte à l'annuaire participatif  afin de consulter la liste des personnes compétentes dans le domaine de l'informatique appliquée à la mécanique. Par l’intermédiaire de l'annuaire participatif, elle peut prendre contact avec Guillaume D, enseignant-chercheur compétent en informatique et en mécanique.
+Dora D. se connecte à l'annuaire participatif  afin de consulter la liste des personnes compétentes dans le domaine de l'informatique appliquée à la mécanique. Par l’intermédiaire de l'annuaire participatif, elle prend contact avec Guillaume D, enseignant-chercheur compétent en informatique et en mécanique.
 
 1 - Rendez-vous sur l'[annuaire participatif](http://agorae.test.hypertopic.org)
 

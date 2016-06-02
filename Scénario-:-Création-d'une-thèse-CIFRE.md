@@ -84,8 +84,7 @@ Guillaume D. cherche ensuite la personne responsable des thèses CIFRE au niveau
 
 ![CIFRE](https://utt.mybalsamiq.com/mockups/4613770.png?key=fdbf9e7c7c006d8f48533b5b5307bd96053d3906)
 
-6 - Retrouvez toutes les informations associées au membre du personnel administratif sélectionné :
-sa fonction au sein de l'école, ses compétences, ses projets... Contactez-le facilement par mail ou par téléphone ou rencontrez-le directement dans son bureau
+6 - Retrouvez toutes les informations associées au membre du personnel administratif sélectionné :  sa fonction au sein de l'école, ses compétences, ses projets... Contactez-le facilement par mail ou par téléphone ou rencontrez-le directement dans son bureau
 
 ![Dora Diop](https://utt.mybalsamiq.com/mockups/4587999.png?key=fe6a015574590b0e94a166666ec29cd5f96f3962)
 

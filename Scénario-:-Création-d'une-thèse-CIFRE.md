@@ -64,7 +64,7 @@ Ensuite, il cherche la personne responsable des thèses CIFRE au niveau administ
 
 1 - Rendez-vous sur l'[annuaire participatif](http://agorae.test.hypertopic.org)
 
-2 - Dans la catégorie _Items_, cliquez sur _Missions de l'UTT_
+2 - Dans la catégorie _Points de vue_, cliquez sur _Missions de l'UTT_
 
 ![Accueil](https://utt.mybalsamiq.com/mockups/4558282.png?key=be4b703ce0c2f0ecc29155fe250da547d17947c8)
 
@@ -80,22 +80,38 @@ Ensuite, il cherche la personne responsable des thèses CIFRE au niveau administ
 
 ![CIFRE](https://utt.mybalsamiq.com/mockups/4613770.png?key=fdbf9e7c7c006d8f48533b5b5307bd96053d3906)
 
-6 - Retrouvez toutes les informations associées au membre du personnel administratif sélectionné : sa fonction au sein de l'école, ses compétences, ses projets... Contactez-le facilement par mail ou par téléphone, ou rencontrez-le directement dans son bureau
+6 - Retrouvez toutes les informations associées à la personne sélectionnée : sa fonction au sein de l'école, ses compétences, ses projets... Contactez-le facilement par mail ou par téléphone
 
 ![Dora Diop](https://utt.mybalsamiq.com/mockups/4587999.png?key=fe6a015574590b0e94a166666ec29cd5f96f3962)
+
+OU
+
+
 
 ***
 
 #####[Consulter le profil d'une personne en fonction de sa photo](../issues/10)
 #####[Consulter le profil d'une personne](../issues/11)
 
+1 - Rendez-vous sur l'[annuaire participatif](http://agorae.test.hypertopic.org)
 
-***
+2 - Dans la catégorie _Items_, cliquez sur _Personnels administratifs_ / _Personnels enseignants_ / _Etudiants_ selon la catégorie de la personne recherchée
 
-1. Une fois sur la liste des personnes affichées en mosaïque, cliquez sur la photo de la personne recherchée afin d'afficher les informations associées à son profil (service, numéro de téléphone, adresse email...)
+![Accueil](https://utt.mybalsamiq.com/mockups/4558282.png?key=be4b703ce0c2f0ecc29155fe250da547d17947c8)
 
-![Guillaume Ducellier](https://utt.mybalsamiq.com/mockups/4588047.png?key=602e0f7af3fad04479d6db894d5874e700619f70)
+3 - La liste de tous les personnels administratifs / personnels enseignants / étudiants s'affiche. Cliquez sur la photo / le nom de l'une des personnes de la liste
+
+![Personnels Administratifs](https://utt.mybalsamiq.com/mockups/4587917.png?key=22d475ddf5f0dc4013833c84d68eee25c6246fe8)
+OU
+![Personnels enseignants](https://utt.mybalsamiq.com/mockups/4587974.png?key=ce13306a08f280c3af6431f8691e1eb7fdfd5c26)
+OU
+![Etudiants](https://utt.mybalsamiq.com/mockups/4591399.png?key=96d96ff63638ee6f35161d8833e6053422765727)
+
 ![Dora Diop](https://utt.mybalsamiq.com/mockups/4587999.png?key=fe6a015574590b0e94a166666ec29cd5f96f3962)
+OU
+![Guillaume Ducellier](https://utt.mybalsamiq.com/mockups/4588047.png?key=602e0f7af3fad04479d6db894d5874e700619f70)
+OU
+![Etienne Cunin](https://utt.mybalsamiq.com/mockups/4591452.png?key=db125ffdaa0dc0550653d01f5a412a8cb1cc4771)
 
 ***
 

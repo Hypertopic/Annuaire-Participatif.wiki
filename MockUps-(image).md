@@ -9,7 +9,7 @@
 ![Transfert](https://utt.mybalsamiq.com/mockups/4613737.png?key=ec0199317d516619d6eaf4e992df528b51c5b5b3)
 ![CIFRE](https://utt.mybalsamiq.com/mockups/4613770.png?key=fdbf9e7c7c006d8f48533b5b5307bd96053d3906)
 ![Formation](https://utt.mybalsamiq.com/mockups/4613790.png?key=1f947b2946acd01aed00c173c708780fbb9a4ef9)
-![SM](https://utt.mybalsamiq.com/mockups/4613815.png?key=af64343fd32561db8fe328dd8c5664a174998d17)
+![SM](https://utt.mybalsamiq.com/mockups/4614053.png?key=a6afe56489b508e0101888fe843576a13c460c60)
 ![TIM](https://utt.mybalsamiq.com/mockups/4613842.png?key=78d1588968bd3caa56732fc27938499ddc3c2918)
 ![Compétences](https://utt.mybalsamiq.com/mockups/4613818.png?key=16d745d9936544b63b8bd49ffb3e2d3b0fc1349f)
 ![Mecanique](https://utt.mybalsamiq.com/mockups/4613886.png?key=044b1ca93919106c55dc473900825eb974cc892a)

@@ -22,7 +22,7 @@ Aurélien B. étant spécialisé dans le domaine de l’informatique et non pas 
 
 ![SM](https://utt.mybalsamiq.com/mockups/4613815.png?key=af64343fd32561db8fe328dd8c5664a174998d17)
 
-6 - Cliquez sur la photo / le nom du membre du personnel enseignant recherché
+6 - La liste des personnes enseignant dans la filière sélectionnée s'affiche. Cliquez sur la photo / le nom de l'un des membres du personnel enseignant
 
 ![TIM](https://utt.mybalsamiq.com/mockups/4613842.png?key=78d1588968bd3caa56732fc27938499ddc3c2918)
 

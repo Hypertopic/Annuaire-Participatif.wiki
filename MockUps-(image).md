@@ -16,3 +16,4 @@
 ![Ingénierie numérique](https://utt.mybalsamiq.com/mockups/4613925.png?key=6816255c5de6ff893e64240e6ffbf16019826972)
 ![Informatique](https://utt.mybalsamiq.com/mockups/4613889.png?key=1c1c8321428e60ba0932d2c28291da9c0d9da029)
 ![Logiciel](https://utt.mybalsamiq.com/mockups/4613927.png?key=a0a0dcc6eef091deeef283f0efcf735caaaef2b1)
+![Centres d'intérêts](https://utt.mybalsamiq.com/mockups/4613955.png?key=c7b765de3fe379278533b6d27d4ce622054724c9)

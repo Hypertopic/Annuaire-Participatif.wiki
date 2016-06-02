@@ -29,7 +29,13 @@ Ensuite, il cherche la personne responsable des thèses CIFRE au niveau administ
 
 ![Accueil](https://utt.mybalsamiq.com/mockups/4558282.png?key=be4b703ce0c2f0ecc29155fe250da547d17947c8)
 
+3. Cliquer sur la photo / le nom du membre du personnel administratif recherché 
+
 ![Personnels Administratifs](https://utt.mybalsamiq.com/mockups/4587917.png?key=22d475ddf5f0dc4013833c84d68eee25c6246fe8)
+
+4. 
+
+![Guillaume Ducellier](https://utt.mybalsamiq.com/mockups/4588047.png?key=602e0f7af3fad04479d6db894d5874e700619f70)
 
 ***
 

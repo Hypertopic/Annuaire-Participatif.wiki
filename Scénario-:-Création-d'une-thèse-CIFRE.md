@@ -10,7 +10,7 @@ Aurélien B. étant spécialisé dans le domaine de l’informatique et non pas 
 
 ![Accueil](https://utt.mybalsamiq.com/mockups/4558282.png?key=be4b703ce0c2f0ecc29155fe250da547d17947c8)
 
-3 - Cliquez sur _Formation_
+3 - Cliquez sur le thème _Formation_
 
 ![Missions de l'UTT](https://utt.mybalsamiq.com/mockups/4558411.png?key=e9086a0db6ddd4272c695db9fe4bfe3406b32255)
 

@@ -6,9 +6,13 @@ Aurélien B. étant spécialisé dans le domaine de l’informatique et non pas 
 
 1 - Rendez-vous sur l'[annuaire participatif](http://agorae.test.hypertopic.org)
 
-2 - Dans la catégorie _Items_, cliquez sur _Personnels enseignants_
+2 - Dans la catégorie _Points de vue_, cliquez sur _Missions de l'UTT_
 
 ![Accueil](https://utt.mybalsamiq.com/mockups/4558282.png?key=be4b703ce0c2f0ecc29155fe250da547d17947c8)
+
+3 - Cliquez sur _Formation_
+
+![Missions de l'UTT](https://utt.mybalsamiq.com/mockups/4558411.png?key=e9086a0db6ddd4272c695db9fe4bfe3406b32255)
 
 3 - Cliquez sur la photo / le nom du membre du personnel enseignant recherché
 

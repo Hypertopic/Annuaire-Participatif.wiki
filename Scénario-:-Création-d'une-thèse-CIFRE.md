@@ -11,7 +11,7 @@ Aurélien B. étant spécialisé dans le domaine de l’informatique et non pas 
 
 ![Accueil](https://utt.mybalsamiq.com/mockups/4558282.png?key=be4b703ce0c2f0ecc29155fe250da547d17947c8)
 
-3. Cliquez sur la photo / le nom du membre du personnel enseignant recherché 
+3. Cliquez sur la photo / le nom du membre du personnel enseignant recherché
 
 ![Personnels enseignants](https://utt.mybalsamiq.com/mockups/4587974.png?key=ce13306a08f280c3af6431f8691e1eb7fdfd5c26)
 

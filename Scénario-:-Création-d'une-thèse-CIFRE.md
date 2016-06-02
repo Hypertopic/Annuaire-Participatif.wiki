@@ -55,6 +55,7 @@ Guillaume D. ne connaissant pas exactement d'étudiant qui correspond aux critè
 Ensuite, il cherche la personne responsable des thèses CIFRE au niveau administratif. Pour cela, il recherche dans la section "mission de l'utt > valorisation", les personnes indiqués sous le thème "CIFRE".
 
 1 - Rendez-vous sur l'[annuaire participatif](http://agorae.test.hypertopic.org)
+
 2 - Dans la catégorie _Items_, cliquez sur _Missions de l'UTT_
 
 ![Accueil](https://utt.mybalsamiq.com/mockups/4558282.png?key=be4b703ce0c2f0ecc29155fe250da547d17947c8)

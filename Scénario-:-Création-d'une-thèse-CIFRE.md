@@ -54,17 +54,25 @@ Guillaume D. ne connaissant pas exactement d'étudiant qui correspond aux critè
 #####[Rechercher les personnes suivant leur affiliation / service / compétences / centre(s) d'intérêt(s) (par attributs)](../issues/16)
 Ensuite, il cherche la personne responsable des thèses CIFRE au niveau administratif. Pour cela, il recherche dans la section "mission de l'utt > valorisation", les personnes indiqués sous le thème "CIFRE".
 
-1. Rendez-vous sur l'[annuaire participatif](http://agorae.test.hypertopic.org)
-2. Dans la catégorie _Items_, cliquez sur _Personnels administratifs_
+1 - Rendez-vous sur l'[annuaire participatif](http://agorae.test.hypertopic.org)
+2 - Dans la catégorie _Items_, cliquez sur _Missions de l'UTT_
 
 ![Accueil](https://utt.mybalsamiq.com/mockups/4558282.png?key=be4b703ce0c2f0ecc29155fe250da547d17947c8)
 ![Personnels Administratifs](https://utt.mybalsamiq.com/mockups/4587917.png?key=22d475ddf5f0dc4013833c84d68eee25c6246fe8)
 
-3 - Cliquez sur la photo / le nom du membre du personnel administratif recherché
+3 - Cliquez sur le thème _Transfert_
 
-![Personnels Administratifs](https://utt.mybalsamiq.com/mockups/4587917.png?key=22d475ddf5f0dc4013833c84d68eee25c6246fe8)
+![Missions de l'UTT](https://utt.mybalsamiq.com/mockups/4558411.png?key=e9086a0db6ddd4272c695db9fe4bfe3406b32255)
 
-4 - Retrouvez toutes les informations associées au membre du personnel administratif sélectionné : sa fonction au sein de l'école, ses compétences, ses projets... Contactez-le facilement par mail ou par téléphone, ou rencontrez-le directement dans son bureau
+4 - Sélectionnez le thème _CIFRE_
+
+![Transfert](https://utt.mybalsamiq.com/mockups/4613737.png?key=ec0199317d516619d6eaf4e992df528b51c5b5b3)
+
+5 - Cliquez sur la photo / le nom de l'un des membres du personnel administratif
+
+![CIFRE](https://utt.mybalsamiq.com/mockups/4613770.png?key=fdbf9e7c7c006d8f48533b5b5307bd96053d3906)
+
+6 - Retrouvez toutes les informations associées au membre du personnel administratif sélectionné : sa fonction au sein de l'école, ses compétences, ses projets... Contactez-le facilement par mail ou par téléphone, ou rencontrez-le directement dans son bureau
 
 ![Dora Diop](https://utt.mybalsamiq.com/mockups/4587999.png?key=fe6a015574590b0e94a166666ec29cd5f96f3962)
 

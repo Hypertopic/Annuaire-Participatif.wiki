@@ -24,7 +24,7 @@ Aurélien B. étant spécialisé dans le domaine de l’informatique et non pas 
 
 6 - Cliquez sur la photo / le nom du membre du personnel enseignant recherché
 
-![Personnels enseignants](https://utt.mybalsamiq.com/mockups/4587974.png?key=ce13306a08f280c3af6431f8691e1eb7fdfd5c26)
+![TIM](https://utt.mybalsamiq.com/mockups/4613842.png?key=78d1588968bd3caa56732fc27938499ddc3c2918)
 
 7 - Retrouvez toutes les informations associées à l'enseignant sélectionné : sa fonction au sein de l'école, ses compétences, ses projets... Contactez-le facilement par mail ou par téléphone, ou rencontrez-le directement dans son bureau
 

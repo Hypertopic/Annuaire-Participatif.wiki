@@ -48,6 +48,14 @@ Ensuite, il cherche la personne responsable des thèses CIFRE au niveau administ
 ![Accueil](https://utt.mybalsamiq.com/mockups/4558282.png?key=be4b703ce0c2f0ecc29155fe250da547d17947c8)
 ![Personnels Administratifs](https://utt.mybalsamiq.com/mockups/4587917.png?key=22d475ddf5f0dc4013833c84d68eee25c6246fe8)
 
+3 - Cliquez sur la photo / le nom du membre du personnel administratif recherché
+
+![Personnels Administratifs](https://utt.mybalsamiq.com/mockups/4587917.png?key=22d475ddf5f0dc4013833c84d68eee25c6246fe8)
+
+4 - Retrouvez toutes les informations associées au membre du personnel administratif sélectionné : sa fonction au sein de l'école, ses compétences, ses projets... Contactez-le facilement par mail ou par téléphone, ou rencontrez-le directement dans son bureau
+
+![Dora Diop](https://utt.mybalsamiq.com/mockups/4587999.png?key=fe6a015574590b0e94a166666ec29cd5f96f3962)
+
 ***
 
 #####[Consulter le profil d'une personne en fonction de sa photo](../issues/10)

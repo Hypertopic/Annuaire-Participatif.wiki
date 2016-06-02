@@ -11,3 +11,4 @@
 ![Formation](https://utt.mybalsamiq.com/mockups/4613790.png?key=1f947b2946acd01aed00c173c708780fbb9a4ef9)
 ![SM](https://utt.mybalsamiq.com/mockups/4613815.png?key=af64343fd32561db8fe328dd8c5664a174998d17)
 ![TIM](https://utt.mybalsamiq.com/mockups/4613842.png?key=78d1588968bd3caa56732fc27938499ddc3c2918)
+![Compétences](https://utt.mybalsamiq.com/mockups/4613818.png?key=16d745d9936544b63b8bd49ffb3e2d3b0fc1349f)

@@ -53,11 +53,11 @@ A l'aide de l'annuaire participatif, il trouve des étudiants de la filière SM 
 
 ![Informatique](https://utt.mybalsamiq.com/mockups/4614076.png?key=c901c4f497b037d21bc32cfd1dc6821ea0cd5109)
 
-5 - La liste des étudiants compétents dans le thème sélectionné s'affiche. Cliquez sur la photo / le nom de l'un des étudiants
+5 - La liste des étudiants / enseignants compétents dans le thème sélectionné s'affiche. Cliquez sur la photo / le nom de l'un des étudiants / enseignants
 
 ![Logiciel](https://utt.mybalsamiq.com/mockups/4613927.png?key=a0a0dcc6eef091deeef283f0efcf735caaaef2b1)
 
-6 - Retrouvez toutes les informations associées à l'étudiant sélectionné : la formation suivie au sein de l'école, ses compétences, ses centres d’intérêts, les UV suivies ce semestre, ses projets... Contactez-le facilement par mail ou par téléphone
+6 - Retrouvez toutes les informations associées à la personne sélectionnée : ses compétences, ses centres d’intérêts, les UV suivies / enseignées ce semestre, ses projets... Contactez-le facilement par mail ou par téléphone
 
 ![Etienne Cunin](https://utt.mybalsamiq.com/mockups/4591452.png?key=db125ffdaa0dc0550653d01f5a412a8cb1cc4771)
 
@@ -118,18 +118,35 @@ OU
 
 ***
 
-#####[Récupérer le profil d'un membre de l'UTT sur LDAP](../issues/18)
-
 #Scénario pour pré-requis
 
 #####[Consulter la liste des personnes par type](../issues/1)
-Dora D. se connecte à l'annuaire participatif  afin de consulter la liste des personnes compétentes dans le domaine de l'informatique appliquée à la mécanique. 
+Dora D. se connecte à l'annuaire participatif  afin de consulter la liste des personnes compétentes dans le domaine de l'informatique appliquée à la mécanique. Par l’intermédiaire de l'annuaire participatif, elle peut prendre contact avec Guillaume D, enseignant-chercheur compétent en informatique et en mécanique.
 
+1 - Rendez-vous sur l'[annuaire participatif](http://agorae.test.hypertopic.org)
+
+2 - Dans la catégorie _Points de vue_, cliquez sur _Compétences_
+
+![Accueil](https://utt.mybalsamiq.com/mockups/4558282.png?key=be4b703ce0c2f0ecc29155fe250da547d17947c8)
+
+3 - Sélectionnez la compétence souhaitée parmi celles proposées dans la liste
+
+![Compétences](https://utt.mybalsamiq.com/mockups/4614062.png?key=83cd3f533df7e516def9e5037b066b336faa3980)
+
+4 - Cliquez sur le thème associé à la compétence choisie
+
+![Mecanique](https://utt.mybalsamiq.com/mockups/4613886.png?key=044b1ca93919106c55dc473900825eb974cc892a)
+
+5 - La liste des enseignants / étudiants compétents dans le thème sélectionné s'affiche. Cliquez sur la photo / le nom de l'un des étudiants / enseignants
+
+![Ingénierie numérique](https://utt.mybalsamiq.com/mockups/4613925.png?key=6816255c5de6ff893e64240e6ffbf16019826972)
+
+6 - Retrouvez toutes les informations associées à la personne sélectionnée : ses compétences, ses centres d’intérêts, les UV suivies ce semestre, ses projets... Contactez-le facilement par mail ou par téléphone (ou rencontrez-le directement dans son bureau dans le cas d'un personnel enseignant / administratif)
+
+![Guillaume Ducellier](https://utt.mybalsamiq.com/mockups/4588047.png?key=602e0f7af3fad04479d6db894d5874e700619f70)
+
+***
+
+#####[Récupérer le profil d'un membre de l'UTT sur LDAP](../issues/18)
 #####[Récupérer la liste des personnes enregistrées dans LDAP](../issues/13)
-Supposons que Aurélien B. connaisse quelqu'un qui pourrait correspondre aux critères souhaitées par la _SNCF_, mais qu'il ne connaisse ni son bureau, ni ses centre d'intérêts, ni peut-être même son nom. Grâce à l'annuaire participatif, il peut consulter la liste de tous les enseignants afin de trouver les informations associées à la personne et la contacter.
-
-***
-
-![Personnels enseignants](https://utt.mybalsamiq.com/mockups/4587974.png?key=ce13306a08f280c3af6431f8691e1eb7fdfd5c26)
-
-***
+Supposons que Aurélien B. connaisse quelqu'un qui pourrait correspondre aux critères souhaitées par la _SNCF_, mais qu'il ne connaisse ni son bureau, ni ses centre d'intérêts, ni même peut-être son nom. Grâce à l'annuaire participatif, il peut consulter la liste de tous les enseignants afin de trouver les informations associées à la personne et la contacter.

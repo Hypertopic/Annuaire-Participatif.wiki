@@ -13,4 +13,6 @@
 ![TIM](https://utt.mybalsamiq.com/mockups/4613842.png?key=78d1588968bd3caa56732fc27938499ddc3c2918)
 ![Compétences](https://utt.mybalsamiq.com/mockups/4613818.png?key=16d745d9936544b63b8bd49ffb3e2d3b0fc1349f)
 ![Mecanique](https://utt.mybalsamiq.com/mockups/4613886.png?key=044b1ca93919106c55dc473900825eb974cc892a)
+![Ingénierie numérique](https://utt.mybalsamiq.com/mockups/4613925.png?key=6816255c5de6ff893e64240e6ffbf16019826972)
 ![Informatique](https://utt.mybalsamiq.com/mockups/4613889.png?key=1c1c8321428e60ba0932d2c28291da9c0d9da029)
+![Logiciel](https://utt.mybalsamiq.com/mockups/4613927.png?key=a0a0dcc6eef091deeef283f0efcf735caaaef2b1)

@@ -1,9 +1,9 @@
 #Scénario : Création d'une thèse CIFRE
 
-La _SNCF_ souhaite réaliser une thèse CIFRE dans le domaine de l'informatique appliquée à la mécanique. Ayant déjà travaillé avec l’UTT sur un sujet de thèse en informatique avec Aurélien B., enseignant dans cette école, l'entreprise décide de contacter ce dernier pour savoir s’il serait de nouveau intéressé par la direction de cette thèse.
+La _SNCF_ souhaite réaliser une thèse CIFRE dans le domaine de l'informatique appliquée à la mécanique. L'entreprise ayant déjà travaillé avec l’UTT sur un sujet de thèse en informatique avec Aurélien B., enseignant dans cette école, elle décide de contacter ce dernier pour savoir s’il serait de nouveau intéressé par la direction de cette thèse.
 
 #####[Rechercher les intervenants d'une filière](../issues/12)
-Aurélien B. est spécialisé dans le domaine de l’informatique, et non en mécanique.
+Cependant, Aurélien B. est spécialisé dans le domaine de l’informatique, et non en mécanique.
 A l'aide de l'annuaire participatif, il recherche alors des enseignants de la filière _Technologie de l'information pour la mécanique_ (_TIM_) qui seraient plus aptes à diriger cette thèse CIFRE.
 Il trouve plusieurs enseignants compétents en informatique et en mécanique, dont Guillaume D., enseignant-chercheur dans la filière _TIM_, qu'il contacte grâce à l'adresse mail disponible sur son profil.
 
@@ -36,7 +36,8 @@ Il trouve plusieurs enseignants compétents en informatique et en mécanique, do
 ***
 
 #####[Rechercher un étudiant à partir de ses compétences ou de ses centres d'intérêt](../issues/19)
-Guillaume D. ne connaissant pas exactement d'étudiant correspondant à la demande de la _SNCF_, il utilise l'annuaire participatif pour trouver les étudiants dont le profil correspond le mieux. Pour cela, il utilise les filtres suivants : "SM", "Transport", "Etudiant"; qui lui retourne les étudiants de la filière SM qui sont intéressés par le domaine des transports. Il prend contact avec les conseillers des étudiants dont le profil correspond pour voir lesquels seront les plus intéressés par la thèse CIFRE. Au final, il reste deux étudiants dans la liste qu'il propose à la SNCF pour le choix final. 
+Guillaume D. ne connaît pas exactement d'étudiant qui pourrait correspondre à la demande de la _SNCF_.
+A l'aide de l'annuaire participatif, il trouve des étudiants de la filière SM intéressés par le domaine des transports. Il prend ensuite contact avec les conseillers des étudiants trouvés afin de déterminer lequel sera le plus apte à réaliser la thèse CIFRE, qu'il pourra ensuite mettre en relation avec la _SNCF_.
 
 1 - Rendez-vous sur l'[annuaire participatif](http://agorae.test.hypertopic.org)
 
@@ -63,7 +64,7 @@ Guillaume D. ne connaissant pas exactement d'étudiant correspondant à la deman
 ***
 
 #####[Rechercher les personnes suivant leur affiliation / service / compétences / centre(s) d'intérêt(s) (par attributs)](../issues/16)
-Ensuite, il cherche la personne responsable des thèses CIFRE au niveau administratif.
+Guillaume D. cherche ensuite la personne responsable des thèses CIFRE au niveau administratif.
 
 1 - Rendez-vous sur l'[annuaire participatif](http://agorae.test.hypertopic.org)
 
@@ -123,10 +124,10 @@ Il choisit donc de contacter Dora D., responsable administratif des thèses CIFR
 #Scénario pour pré-requis
 
 #####[Consulter la liste des personnes par type](../issues/1)
-Dora D. désire connaître des personnes compétentes dans le domaine de l'informatique appliqué à la mécanique. Elle se connecte à l'annuaire participatif afin de faire une recherche sur la compétence mécanique. Elle obtient la liste des personnes correspondant à sa recherche.
+Dora D. se connecte à l'annuaire participatif  afin de consulter la liste des personnes compétentes dans le domaine de l'informatique appliquée à la mécanique. 
 
 #####[Récupérer la liste des personnes enregistrées dans LDAP](../issues/13)
-Supposons que Aurélien B. connaisse quelqu'un pour la thèse CIFRE mais qu'il ne sait pas où il travaille (ni ses compétences, ni ses centres d'intérêts), il consulte alors la liste de tous les enseignants pour le trouver.
+Supposons que Aurélien B. connaisse quelqu'un qui pourrait correspondre aux critères souhaitées par la _SNCF_, mais qu'il ne connaisse ni son bureau, ni ses centre d'intérêts, ni peut-être même son nom. Grâce à l'annuaire participatif, il peut consulter la liste de tous les enseignants afin de trouver les informations associées à la personne et la contacter.
 
 ***
 

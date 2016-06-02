@@ -25,6 +25,23 @@ Aurélien B. étant spécialisé dans le domaine de l’informatique et non pas 
 #####[Rechercher un étudiant à partir de ses compétences ou de ses centres d'intérêt](../issues/19)
 Guillaume D. ne connaissant pas exactement d'étudiant qui correspond aux critères correspondant à la demande de la SNCF décide d'utiliser l'Annuaire Participatif pour trouver les étudiants dont le profil correspond le mieux. Pour cela il utilise les filtres suivants : "SM", "Transport", "Etudiant"; qui lui retourne les étudiants de la filière SM qui sont intéressés par le domaine des transports. Il prend contact avec les conseillers des étudiants dont le profil correspond pour voir lesquels seront les plus intéressés par la thèse CIFRE. Au final, il reste deux étudiants dans la liste qu'il propose à la SNCF pour le choix final. 
 
+***
+
+1 - Rendez-vous sur l'[annuaire participatif](http://agorae.test.hypertopic.org)
+
+2 - Dans la catégorie _Items_, cliquez sur _Etudiants_
+
+![Accueil](https://utt.mybalsamiq.com/mockups/4558282.png?key=be4b703ce0c2f0ecc29155fe250da547d17947c8)
+
+3 - Cliquez sur la photo / le nom de l'étudiant recherché
+
+![Etudiants](https://utt.mybalsamiq.com/mockups/4591399.png?key=96d96ff63638ee6f35161d8833e6053422765727)
+
+4 - Retrouvez toutes les informations associées à l'étudiant sélectionné : la formation suivie au sein de l'école, ses compétences, ses loisirs, les UV suivies ce semestre, ses projets... Contactez-le facilement par mail ou téléphone
+
+![Etienne Cunin](https://utt.mybalsamiq.com/mockups/4591452.png?key=db125ffdaa0dc0550653d01f5a412a8cb1cc4771)
+
+***
 
 #####[Rechercher les personnes suivant leur affiliation / service / compétences / centre(s) d'intérêt(s) (par attributs)](../issues/16)
 Ensuite, il cherche la personne responsable des thèses CIFRE au niveau administratif. Pour cela, il recherche dans la section "mission de l'utt > valorisation", les personnes indiqués sous le thème "CIFRE".

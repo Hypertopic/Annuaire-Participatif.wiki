@@ -10,7 +10,14 @@ Aurélien B. étant spécialisé dans le domaine de l’informatique et non pas 
 2. Dans la catégorie _Items_, cliquez sur _Personnels enseignants_
 
 ![Accueil](https://utt.mybalsamiq.com/mockups/4558282.png?key=be4b703ce0c2f0ecc29155fe250da547d17947c8)
+
+3. Cliquez sur la photo / le nom du membre du personnel enseignant recherché 
+
 ![Personnels enseignants](https://utt.mybalsamiq.com/mockups/4587974.png?key=ce13306a08f280c3af6431f8691e1eb7fdfd5c26)
+
+4. Retrouvez toutes les informations associées à l'enseignant sélectionné : sa fonction au sein de l'école, ses compétences, ses projets... Contactez-le facilement par mail ou téléphone, ou rencontrez-le directement dans son bureau
+
+![Guillaume Ducellier](https://utt.mybalsamiq.com/mockups/4588047.png?key=602e0f7af3fad04479d6db894d5874e700619f70)
 
 ***
 
@@ -28,9 +35,6 @@ Ensuite, il cherche la personne responsable des thèses CIFRE au niveau administ
 2. Dans la catégorie _Items_, cliquez sur _Personnels administratifs_
 
 ![Accueil](https://utt.mybalsamiq.com/mockups/4558282.png?key=be4b703ce0c2f0ecc29155fe250da547d17947c8)
-
-3. Cliquer sur la photo / le nom du membre du personnel administratif recherché 
-
 ![Personnels Administratifs](https://utt.mybalsamiq.com/mockups/4587917.png?key=22d475ddf5f0dc4013833c84d68eee25c6246fe8)
 
 ***

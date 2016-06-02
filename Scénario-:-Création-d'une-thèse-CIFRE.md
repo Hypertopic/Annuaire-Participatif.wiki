@@ -14,11 +14,19 @@ Aurélien B. étant spécialisé dans le domaine de l’informatique et non pas 
 
 ![Missions de l'UTT](https://utt.mybalsamiq.com/mockups/4558411.png?key=e9086a0db6ddd4272c695db9fe4bfe3406b32255)
 
-3 - Cliquez sur la photo / le nom du membre du personnel enseignant recherché
+4 - Sélectionnez la branche correspondant au domaine de compétences recherché
+
+![Formation](https://utt.mybalsamiq.com/mockups/4613790.png?key=1f947b2946acd01aed00c173c708780fbb9a4ef9)
+
+5 - Sélectionnez la filière correspondant au domaine de compétences recherché
+
+![SM](https://utt.mybalsamiq.com/mockups/4613815.png?key=af64343fd32561db8fe328dd8c5664a174998d17)
+
+6 - Cliquez sur la photo / le nom du membre du personnel enseignant recherché
 
 ![Personnels enseignants](https://utt.mybalsamiq.com/mockups/4587974.png?key=ce13306a08f280c3af6431f8691e1eb7fdfd5c26)
 
-4 - Retrouvez toutes les informations associées à l'enseignant sélectionné : sa fonction au sein de l'école, ses compétences, ses projets... Contactez-le facilement par mail ou par téléphone, ou rencontrez-le directement dans son bureau
+7 - Retrouvez toutes les informations associées à l'enseignant sélectionné : sa fonction au sein de l'école, ses compétences, ses projets... Contactez-le facilement par mail ou par téléphone, ou rencontrez-le directement dans son bureau
 
 ![Guillaume Ducellier](https://utt.mybalsamiq.com/mockups/4588047.png?key=602e0f7af3fad04479d6db894d5874e700619f70)
 

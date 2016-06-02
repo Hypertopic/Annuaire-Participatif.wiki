@@ -103,7 +103,7 @@ OU
 OU
 ![Etudiants](https://utt.mybalsamiq.com/mockups/4591399.png?key=96d96ff63638ee6f35161d8833e6053422765727)
 
-4 - Retrouvez toutes les informations associées à la personne sélectionnée : sa fonction au sein de l'école, ses compétences, ses projets... Contactez-le facilement par mail ou par téléphone (ou rencontrez-le directement dans son bureau dans le cas d'un personnel enseignant / administratif
+4 - Retrouvez toutes les informations associées à la personne sélectionnée : sa fonction au sein de l'école, ses compétences, ses projets... Contactez-le facilement par mail ou par téléphone (ou rencontrez-le directement dans son bureau dans le cas d'un personnel enseignant / administratif)
 
 ![Dora Diop](https://utt.mybalsamiq.com/mockups/4587999.png?key=fe6a015574590b0e94a166666ec29cd5f96f3962)
 OU

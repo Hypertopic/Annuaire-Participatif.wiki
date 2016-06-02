@@ -14,6 +14,6 @@
 ![Compétences](https://utt.mybalsamiq.com/mockups/4614062.png?key=83cd3f533df7e516def9e5037b066b336faa3980)
 ![Mecanique](https://utt.mybalsamiq.com/mockups/4613886.png?key=044b1ca93919106c55dc473900825eb974cc892a)
 ![Ingénierie numérique](https://utt.mybalsamiq.com/mockups/4613925.png?key=6816255c5de6ff893e64240e6ffbf16019826972)
-![Informatique](https://utt.mybalsamiq.com/mockups/4613889.png?key=1c1c8321428e60ba0932d2c28291da9c0d9da029)
+![Informatique](https://utt.mybalsamiq.com/mockups/4614076.png?key=c901c4f497b037d21bc32cfd1dc6821ea0cd5109)
 ![Logiciel](https://utt.mybalsamiq.com/mockups/4613927.png?key=a0a0dcc6eef091deeef283f0efcf735caaaef2b1)
 ![Centres d'intérêts](https://utt.mybalsamiq.com/mockups/4613955.png?key=c7b765de3fe379278533b6d27d4ce622054724c9)

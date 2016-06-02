@@ -46,11 +46,11 @@ Guillaume D. ne connaissant pas exactement d'étudiant correspondant à la deman
 
 3 - Sélectionnez la compétence souhaitée parmi celles proposées dans la liste
 
-![Compétences](https://utt.mybalsamiq.com/mockups/4613818.png?key=16d745d9936544b63b8bd49ffb3e2d3b0fc1349f)
+![Compétences](https://utt.mybalsamiq.com/mockups/4614062.png?key=83cd3f533df7e516def9e5037b066b336faa3980)
 
 4 - Cliquez sur le thème associé à la compétence choisie
 
-![Informatique](https://utt.mybalsamiq.com/mockups/4613889.png?key=1c1c8321428e60ba0932d2c28291da9c0d9da029)
+![Informatique](https://utt.mybalsamiq.com/mockups/4614076.png?key=c901c4f497b037d21bc32cfd1dc6821ea0cd5109)
 
 5 - La liste des étudiants compétents dans le thème sélectionné s'affiche. Cliquez sur la photo / le nom de l'un des étudiants
 

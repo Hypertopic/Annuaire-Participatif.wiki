@@ -29,6 +29,13 @@ Michel D souhaite enrichir son profil afin d'être contacté le plus rapidement 
 - Des liens vers les profils Linkedin de ses recommandations
 - etc.
 
+Michel D appuie sur le + rouge :
+![capture d ecran 2016-06-03 a 12 41 03](https://cloud.githubusercontent.com/assets/2145682/15776592/1376a752-2989-11e6-8315-2bf215918f39.png)
+
+Michel D renseigne son Linkedin :
+![capture d ecran 2016-06-03 a 12 48 35](https://cloud.githubusercontent.com/assets/2145682/15776652/87655fa0-2989-11e6-9f36-a64c4fbe14dc.png)
+
+
 #####[Ajouter une compétence à la liste des compétences](../issues/2)
 Malheureusement, parmi la liste de compétence disponible, il ne voit pas la compétence "Systèmes embarqués". Il se rend donc dans la liste des compétences pour ajouter cette compétence (et l'ajouter à son profil par la suite).
 

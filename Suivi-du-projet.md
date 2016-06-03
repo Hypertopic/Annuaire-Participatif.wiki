@@ -134,3 +134,15 @@ Cette page a pour but de suivre les évolutions du projet, de justifier les choi
 **Groupe du vendredi**
 
 TODO
+
+## Séance n°9 - Aurélien Benel
+
+**Groupe du jeudi**
+
+- Création de [nouvelles maquettes](https://github.com/Hypertopic/Annuaire-Participatif/wiki/MockUps-(image)) sur [Balsamiq](https://www.mybalsamiq.com/login)
+- Ajout de maquettes et d'instructions au scénario [Création d'une thèse CIFRE](https://github.com/Hypertopic/Annuaire-Participatif/wiki/Scénario-:-Création-d'une-thèse-CIFRE) : les différentes sections du scénario correspondent aux manuels des fonctionnalités
+- Réalisation de certains [tests de recette](https://github.com/Hypertopic/Agorae/pulls?q=is%3Aopen+is%3Apr)
+
+**Groupe du vendredi**
+
+TODO

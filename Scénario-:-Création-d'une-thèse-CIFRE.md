@@ -15,7 +15,7 @@ Il trouve plusieurs enseignants compétents en informatique et en mécanique, do
 
 3 - Cliquez ensuite sur le thème _Formation_
 
-![Missions de l'UTT](https://utt.mybalsamiq.com/mockups/4558411.png?key=e9086a0db6ddd4272c695db9fe4bfe3406b32255)
+![Missions de l'UTT](https://utt.mybalsamiq.com/mockups/4640301.png?key=f115ef49ef4d0b25e3f717a3d2d19194090e5e8b)
 
 4 - Sélectionnez la branche correspondant au domaine de compétences recherché
 

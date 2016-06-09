@@ -170,9 +170,9 @@ L'étudiant Etienne C. se rend sur l'annuaire participatif afin de compléter so
 
 ![Personnels Administratifs](https://utt.mybalsamiq.com/mockups/4587917.png?key=22d475ddf5f0dc4013833c84d68eee25c6246fe8)
 
-4 - Sur le profil de la personne, cliquez sur le bouton _OFF_ (assurez-vous d'être connecté avec votre identifiant / mot de passe UTT)
+4 - Sur le profil de la personne, cliquez sur le bouton _OFF_ en haut à droite de la page (assurez-vous d'être connecté avec votre identifiant / mot de passe UTT)
 
-5 - Cliquez sur le bouton "+" rouge à droite de _Ressources secondaires_
+5 - Cliquez sur le bouton **+** rouge à droite de _Ressources secondaires_
 
 ![capture d ecran 2016-06-03 a 12 41 03](https://cloud.githubusercontent.com/assets/2145682/15776592/1376a752-2989-11e6-8315-2bf215918f39.png)
 

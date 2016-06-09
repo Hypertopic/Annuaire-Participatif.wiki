@@ -156,8 +156,8 @@ Supposons que Aurélien B. connaisse quelqu'un qui pourrait correspondre aux cri
 #####[Ajouter une ressource secondaire](../issues/20)
 L'étudiant Etienne C. se rend sur l'annuaire participatif afin de compléter son profil avec :
 
-* un lien vers son profil LinkedIn, afin que les internautes puissent consulter ses compétences et son parcours scolaire / professionnel
-* un lien vers sa chaîne YouTube : les utilisateurs pourront ainsi visionner ses tutoriels réalisés lors de projets menés à l'UTT
+* un lien vers son profil [LinkedIn](https://www.linkedin.com), afin que les internautes puissent consulter ses compétences et son parcours scolaire / professionnel
+* un lien vers sa chaîne [YouTube](https://www.youtube.com/?hl=fr&gl=FR) : les utilisateurs pourront ainsi visionner ses tutoriels réalisés lors de projets menés à l'UTT
 * un lien vers le site Web de jeux vidéos qu'il a conçu et développé
 
 1 - Rendez-vous sur l'[annuaire participatif](http://agorae.test.hypertopic.org)

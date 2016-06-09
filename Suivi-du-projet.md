@@ -142,7 +142,7 @@ TODO
 - Ajout de maquettes et d'instructions au scénario [Création d'une thèse CIFRE](https://github.com/Hypertopic/Annuaire-Participatif/wiki/Scénario-:-Création-d'une-thèse-CIFRE) : les différentes sections du scénario correspondent aux manuels des fonctionnalités
 - Réalisation de certains [tests de recette](https://github.com/Hypertopic/Agorae/pulls?q=is%3Aopen+is%3Apr)
 - Suppression de certains fichiers inutiles sur [GitHub](https://github.com/Hypertopic/Annuaire-Participatif/wiki) et réorganisation des fichiers
-- Début de la réalisation du [support de présentation](https://docs.google.com/presentation/d/1ucey-pH7uqRxx-ERIvY67X5fPND3O51QfvtziTjLB6I/edit#slide=id.p) sur Google Drive pour notre passage à l'oral
+- Début de la réalisation du [support de présentation](https://docs.google.com/presentation/d/1ucey-pH7uqRxx-ERIvY67X5fPND3O51QfvtziTjLB6I/edit#slide=id.p) sur Google Slides pour notre passage à l'oral
 
 **Groupe du vendredi**
 

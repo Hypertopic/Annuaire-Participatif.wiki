@@ -16,4 +16,5 @@
 ![Ingénierie numérique](https://utt.mybalsamiq.com/mockups/4613925.png?key=6816255c5de6ff893e64240e6ffbf16019826972)
 ![Informatique](https://utt.mybalsamiq.com/mockups/4614076.png?key=c901c4f497b037d21bc32cfd1dc6821ea0cd5109)
 ![Logiciel](https://utt.mybalsamiq.com/mockups/4613927.png?key=a0a0dcc6eef091deeef283f0efcf735caaaef2b1)
-![Centres d'intérêts](https://utt.mybalsamiq.com/mockups/4613955.png?key=c7b765de3fe379278533b6d27d4ce622054724c9)
+![Centres d'intérêts](https://utt.mybalsamiq.com/mockups/4640342.png?key=e7c30ec78ba575e0f9ed8cc0ad60e8183466e25f)
+![Sports](https://utt.mybalsamiq.com/mockups/4640357.png?key=1c821806775b35a64cac276d7d438668f301ef12)

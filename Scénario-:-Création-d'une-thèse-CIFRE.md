@@ -135,7 +135,7 @@ Dora D. se connecte à l'annuaire participatif  afin de consulter la liste des p
 
 4 - Cliquez sur le thème associé à la compétence choisie
 
-![Mecanique](https://utt.mybalsamiq.com/mockups/4613886.png?key=044b1ca93919106c55dc473900825eb974cc892a)
+![Mecanique](https://utt.mybalsamiq.com/mockups/4614113.png?key=7789ac4fd86fe91d56f2f8003f203d5960467ad2)
 
 5 - La liste des enseignants / étudiants compétents dans le thème sélectionné s'affiche. Cliquez sur la photo / le nom de l'un des étudiants / enseignants
 

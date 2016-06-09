@@ -1,18 +1,5 @@
 Cette page a pour but de suivre les évolutions du projet, de justifier les choix pris par chacun des groupes.
 
-* [Agorae](http://agorae.test.hypertopic.org/)
-
-* [Prototype v0 annuaire participatif](https://alambix.utt.fr/APP_ANCOL/controleur/welcomeControllerNew.php)
-
-* [Groupe Facebook](https://www.facebook.com/groups/1078261008913270/)
-
-* [Mock-up Balsamiq](https://utt.mybalsamiq.com/projects/if05-annuaire-participatif/grid)
-
-* [Diagramme de cas d'utilisation](https://cacoo.com/diagrams/xsFPfYcqw9nzuqzV)
-
-* [Kanban](https://huboard.com/Hypertopic/Annuaire-Participatif/)
-
-
 ## Séance n°1
 
 **Groupe du jeudi**

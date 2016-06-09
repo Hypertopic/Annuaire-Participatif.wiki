@@ -6,6 +6,7 @@
 * [Mock-up Balsamiq](https://utt.mybalsamiq.com/projects/if05-annuaire-participatif/grid)
 * [Diagramme de cas d'utilisation](https://cacoo.com/diagrams/xsFPfYcqw9nzuqzV)
 * [Kanban](https://huboard.com/Hypertopic/Annuaire-Participatif/)
+* [Presentation IF05 Google Slides](https://docs.google.com/presentation/d/1ucey-pH7uqRxx-ERIvY67X5fPND3O51QfvtziTjLB6I/edit?usp=sharing)
 
 ##Boite à idées
 0. Rendre l'annuaire participatif disponible aux étudiants

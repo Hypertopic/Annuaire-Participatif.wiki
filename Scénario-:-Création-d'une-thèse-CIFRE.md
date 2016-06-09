@@ -150,3 +150,34 @@ Dora D. se connecte à l'annuaire participatif  afin de consulter la liste des p
 #####[Récupérer le profil d'un membre de l'UTT sur LDAP](../issues/18)
 #####[Récupérer la liste des personnes enregistrées dans LDAP](../issues/13)
 Supposons que Aurélien B. connaisse quelqu'un qui pourrait correspondre aux critères souhaitées par la _SNCF_, mais qu'il ne connaisse ni son bureau, ni ses centre d'intérêts, ni même peut-être son nom. Grâce à l'annuaire participatif, il peut consulter la liste de tous les enseignants afin de trouver les informations associées à la personne et la contacter.
+
+***
+
+#####[Ajouter une ressource secondaire](../issues/20)
+L'étudiant Etienne C. se rend sur l'annuaire participatif afin de compléter son profil avec :
+
+* un lien vers son profil LinkedIn, afin que les internautes consultent ses compétences professionnelles et son parcours scolaire / professionnel
+* un lien vers sa chaîne YouTube : les utilisateurs pourront ainsi visionner ses tutoriels réalisés lors de projets menés à l'UTT
+* un lien vers le site Web de jeux vidéos qu'il a conçu et développé
+
+1 - Rendez-vous sur l'[annuaire participatif](http://agorae.test.hypertopic.org)
+
+2 - Dans la catégorie _Items_, cliquez sur l'un des éléments de la liste selon la catégorie de la personne recherchée
+
+![Accueil](https://utt.mybalsamiq.com/mockups/4558282.png?key=be4b703ce0c2f0ecc29155fe250da547d17947c8)
+
+3 - La liste des personnes de la catégorie recherchée s'affiche. Cliquez sur la photo / le nom de l'une des personnes de la liste
+
+![Personnels Administratifs](https://utt.mybalsamiq.com/mockups/4587917.png?key=22d475ddf5f0dc4013833c84d68eee25c6246fe8)
+
+4 - Sur le profil de la personne, cliquez sur le bouton _OFF_ (assurez-vous d'être connecté avec votre identifiant / mot de passe UTT)
+
+5 - Cliquez sur le bouton "+" rouge à droite de _Ressources secondaires_
+
+![capture d ecran 2016-06-03 a 12 41 03](https://cloud.githubusercontent.com/assets/2145682/15776592/1376a752-2989-11e6-8315-2bf215918f39.png)
+
+6 - Une fenêtre pop-up s'ouvre : renseignez les champs disponibles et cliquez sur _Référencer_
+
+![capture d ecran 2016-06-03 a 12 48 35](https://cloud.githubusercontent.com/assets/2145682/15776652/87655fa0-2989-11e6-9f36-a64c4fbe14dc.png)
+
+***

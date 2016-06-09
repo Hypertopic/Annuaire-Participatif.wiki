@@ -1,17 +1,11 @@
-##Suivi du projet
-[Suivi du projet](https://github.com/Hypertopic/Annuaire-Participatif/wiki/Suivi-du-projet)
-
-##Rechercher dans le LDAP UTT : 
-
-`ldapsearch -h ldap.utt.fr -x`
-
-##Liste des scénarios:
-1. Création d'une thèse CIFRE ([voir](https://github.com/Hypertopic/Annuaire-Participatif/wiki/Sc%C3%A9nario-:-Cr%C3%A9ation-d'une-th%C3%A8se-CIFRE))
-2. Recherche de membres pour un projet associatif ([voir](https://github.com/Hypertopic/Annuaire-Participatif/wiki/Sc%C3%A9nario-:-Recherche-de-membres-pour-un-projet-associatif))
-
-##Liste des fonctionnalités par scénario:
-1. Création d'une thèse CIFRE ([voir](https://github.com/Hypertopic/Annuaire-Participatif/wiki/Sc%C3%A9nario-:-Cr%C3%A9ation-d'une-th%C3%A8se-CIFRE#fontionalit%C3%A9s-associ%C3%A9es-au-sc%C3%A9nario))
-2. Recherche de membres pour un projet associatif ([voir](https://github.com/Hypertopic/Annuaire-Participatif/wiki/Sc%C3%A9nario-:-Recherche-de-membres-pour-un-projet-associatif#fonctionnalit%C3%A9s-associ%C3%A9es-au-sc%C3%A9nario))
+##Liens utiles
+* [Suivi du projet](https://github.com/Hypertopic/Annuaire-Participatif/wiki/Suivi-du-projet)
+* [Agorae](http://agorae.test.hypertopic.org/)
+* [Prototype v0 annuaire participatif](https://alambix.utt.fr/APP_ANCOL/controleur/welcomeControllerNew.php)
+* [Groupe Facebook](https://www.facebook.com/groups/1078261008913270/)
+* [Mock-up Balsamiq](https://utt.mybalsamiq.com/projects/if05-annuaire-participatif/grid)
+* [Diagramme de cas d'utilisation](https://cacoo.com/diagrams/xsFPfYcqw9nzuqzV)
+* [Kanban](https://huboard.com/Hypertopic/Annuaire-Participatif/)
 
 ##Boite à idées
 0. Rendre l'annuaire participatif disponible aux étudiants
@@ -19,3 +13,7 @@
 2. Gestion de projet via l'annuaire
 3. Liste de compétences
 4. Mise en place d'alerte dans la cas où personne ne correspond lors d'une recherche
+
+##Rechercher dans le LDAP UTT : 
+
+`ldapsearch -h ldap.utt.fr -x`

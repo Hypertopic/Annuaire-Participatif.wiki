@@ -35,7 +35,7 @@ Il trouve plusieurs enseignants compétents en informatique et en mécanique, do
 
 ***
 
-#####[Rechercher un étudiant à partir de ses compétences ou de ses centres d'intérêt](../issues/19)
+#####[Rechercher un étudiant à partir de ses compétences](../issues/19)
 Guillaume D. ne connaît pas exactement d'étudiant qui pourrait correspondre à la demande de la _SNCF_.
 A l'aide de l'annuaire participatif, il trouve des étudiants de la filière SM intéressés par le domaine des transports. Il prend ensuite contact avec les conseillers des étudiants trouvés afin de déterminer lequel sera le plus apte à réaliser la thèse CIFRE, qu'il pourra ensuite mettre en relation avec la _SNCF_.
 
@@ -54,6 +54,33 @@ A l'aide de l'annuaire participatif, il trouve des étudiants de la filière SM 
 ![Informatique](https://utt.mybalsamiq.com/mockups/4614076.png?key=c901c4f497b037d21bc32cfd1dc6821ea0cd5109)
 
 5 - La liste des étudiants / enseignants compétents dans le thème sélectionné s'affiche. Cliquez sur la photo / le nom de l'un des étudiants / enseignants
+
+![Logiciel](https://utt.mybalsamiq.com/mockups/4613927.png?key=a0a0dcc6eef091deeef283f0efcf735caaaef2b1)
+
+6 - Retrouvez toutes les informations associées à la personne sélectionnée : ses compétences, ses centres d’intérêts, les UV suivies / enseignées ce semestre, des liens vers ses projets, un lien vers son profil [LinkedIn](https://www.linkedin.com) et sa chaîne [YouTube](https://www.youtube.com/?hl=fr&gl=FR)... Contactez-le facilement par mail ou par téléphone (ou rencontrez-le directement dans son bureau dans le cas d'un personnel enseignant / administratif)
+
+![Etienne Cunin](https://utt.mybalsamiq.com/mockups/4591452.png?key=db125ffdaa0dc0550653d01f5a412a8cb1cc4771)
+
+***
+
+#####[Rechercher un étudiant à partir de ses centres d'intérêts](../issues/19)
+Grâce à l'annuaire participatif, Guillaume D. peut chercher des étudiants en fonction d'un centre d'intérêt : le sport, la danse, les jeux vidéos...
+
+1 - Rendez-vous sur l'[annuaire participatif](http://agorae.test.hypertopic.org)
+
+2 - Dans la catégorie _Points de vue_, cliquez sur _Centres d'intérêts_
+
+![Accueil](https://utt.mybalsamiq.com/mockups/4558282.png?key=be4b703ce0c2f0ecc29155fe250da547d17947c8)
+
+3 - Sélectionnez le centre d'intérêt recherché parmi ceux proposés dans la liste
+
+![Centres d'intérêts](https://utt.mybalsamiq.com/mockups/4640342.png?key=e7c30ec78ba575e0f9ed8cc0ad60e8183466e25f)
+
+4 - Cliquez sur le thème associé au centre d'intérêt choisi
+
+![Sports](https://utt.mybalsamiq.com/mockups/4640357.png?key=1c821806775b35a64cac276d7d438668f301ef12)
+
+5 - La liste des étudiants / enseignants intéressés par le thème sélectionné s'affiche. Cliquez sur la photo / le nom de l'un des étudiants / enseignants
 
 ![Logiciel](https://utt.mybalsamiq.com/mockups/4613927.png?key=a0a0dcc6eef091deeef283f0efcf735caaaef2b1)
 

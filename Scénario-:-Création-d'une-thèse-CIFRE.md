@@ -64,7 +64,7 @@ A l'aide de l'annuaire participatif, il trouve des étudiants de la filière SM 
 ***
 
 #####[Rechercher un étudiant à partir de ses centres d'intérêts](../issues/19)
-Grâce à l'annuaire participatif, Guillaume D. peut chercher des étudiants en fonction d'un centre d'intérêt : le sport, la danse, les jeux vidéos...
+Grâce à l'annuaire participatif, Guillaume D. peut chercher des étudiants en fonction de leurs centres d'intérêts : le sport, la danse, les jeux vidéos...
 
 1 - Rendez-vous sur l'[annuaire participatif](http://agorae.test.hypertopic.org)
 

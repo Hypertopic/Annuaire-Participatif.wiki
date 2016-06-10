@@ -132,7 +132,7 @@ TODO
 
 **Groupe du vendredi**
 
-TODO
+- Vérifications et validations des derniers tests et des manuels
 
 ## Séance n°10 - Aurélien Benel
 
@@ -146,4 +146,6 @@ TODO
 
 **Groupe du vendredi**
 
-TODO
+- Rédaction du plan + début de la présentation
+
+- Mise à jour de l'arborescence

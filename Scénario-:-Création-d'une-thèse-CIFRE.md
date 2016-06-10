@@ -204,5 +204,3 @@ L'étudiant Etienne C. se rend sur l'annuaire participatif afin de compléter so
 #####[Récupérer le profil d'un membre de l'UTT sur LDAP](../issues/18)
 #####[Récupérer la liste des personnes enregistrées dans LDAP](../issues/13)
 Supposons que Aurélien B. connaisse quelqu'un qui pourrait correspondre aux critères souhaitées par la _SNCF_, mais qu'il ne connaisse ni son bureau, ni ses centre d'intérêts, ni même peut-être son nom. Grâce à l'annuaire participatif, il peut consulter la liste de tous les enseignants afin de trouver les informations associées à la personne et la contacter.
-
-***

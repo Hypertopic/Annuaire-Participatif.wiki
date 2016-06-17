@@ -146,6 +146,11 @@ TODO
 
 **Groupe du vendredi**
 
-- Rédaction du plan + début de la présentation
-
+- Rédaction du plan et début de la présentation
 - Mise à jour de l'arborescence
+
+## Séance n°11 - Aurélien Benel
+
+**Groupe du jeudi**
+
+- Réalisation du [support](https://docs.google.com/presentation/d/1ucey-pH7uqRxx-ERIvY67X5fPND3O51QfvtziTjLB6I/edit#slide=id.p) pour la présentation finale de groupe (contenu et mise en forme)
